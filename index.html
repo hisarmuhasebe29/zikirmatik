@@ -648,6 +648,52 @@ nav.tabs button[aria-current="page"] svg{transform:translateY(-1px) scale(1.12)}
 .kuran .kmainr svg{color:var(--coral);flex:none}
 .kuran .kx{border:0;background:transparent;font-size:24px;color:var(--muted);padding:0 16px;cursor:pointer}
 .kuran .khatn{margin:0}
+/* v.22 Mushaf görünümü */
+body.msopen{overflow:hidden}
+#mushaf{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;background:#f6f1e4;color:#1b1b1b;padding:env(safe-area-inset-top,0) env(safe-area-inset-right,0) env(safe-area-inset-bottom,0) env(safe-area-inset-left,0)}
+#mushaf[hidden]{display:none}
+#mushaf .msbar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px 4px}
+#mushaf .msx{border:0;background:transparent;color:#8a6d2f;font:700 14px var(--f-ui);padding:6px 8px;border-radius:10px;cursor:pointer}
+#mushaf .msx[data-ms="meal"]{border:1px solid #c9b58a;color:#6b5320}
+#mushaf .mstt{font:600 14px var(--f-ui);color:#6b5320}
+#mushaf .msstage{flex:1;min-height:0;display:flex;align-items:stretch;justify-content:center;padding:4px 8px}
+#mushaf .msframe{width:100%;max-width:560px;display:flex;padding:11px;border-radius:4px;
+  background:#1f4fa3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 22 22'%3E%3Crect width='22' height='22' fill='%231f4fa3'/%3E%3Cpath d='M11 1.5l2.4 4.2 4.8-.7-.7 4.8L21.7 11l-4.2 2.4.7 4.8-4.8-.7L11 21.7l-2.4-4.2-4.8.7.7-4.8L.3 11l4.2-2.4-.7-4.8 4.8.7z' fill='%23d9b45a'/%3E%3Ccircle cx='11' cy='11' r='3.2' fill='%23f6f1e4'/%3E%3Ccircle cx='11' cy='11' r='1.4' fill='%23c23e2d'/%3E%3C/svg%3E");
+  box-shadow:0 0 0 2px #8a6d2f,0 0 0 4px #efe6cf,0 0 0 6px #8a6d2f,0 6px 18px rgba(0,0,0,.18)}
+#mushaf .msin{flex:1;display:flex;padding:5px;background:#efe6cf;box-shadow:inset 0 0 0 1.5px #8a6d2f}
+#mushaf .mspage{flex:1;min-height:0;overflow:hidden;background:#fffdf7;box-shadow:inset 0 0 0 1px #8a6d2f,inset 0 0 0 4px #fffdf7,inset 0 0 0 5px #1f4fa3;padding:12px 14px;font-family:"Amiri Quran","Amiri",var(--f-ar);line-height:2.05;font-size:24px;display:flex;flex-direction:column;justify-content:center}
+#mushaf .mspage.msscroll{overflow-y:auto;justify-content:flex-start}
+#mushaf .mstx{margin:0;text-align:justify;text-align-last:center;direction:rtl}
+#mushaf .msay{border-radius:6px;cursor:pointer;transition:background .2s;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#mushaf .msay.mssel{background:#cdeccf}
+#mushaf .msay.msplay{background:#d7f0d9;box-shadow:0 0 0 2px #cdeccf}
+#mushaf .mssj{color:#c23e2d}
+#mushaf .msgul{position:relative;display:inline-grid;place-items:center;width:1.25em;height:1.25em;vertical-align:-.28em;margin:0 .06em}
+#mushaf .msgul svg{position:absolute;inset:0;width:100%;height:100%}
+#mushaf .msgul b{position:relative;font:700 .46em var(--f-ar);color:#173f86;line-height:1}
+#mushaf .mskar{position:relative;height:2.05em;margin:.2em 0 .1em;display:grid;place-items:center;flex:none}
+#mushaf .mskar svg{position:absolute;inset:0;width:100%;height:100%}
+#mushaf .mskar span{position:relative;font-size:.72em;color:#5b4413;font-family:"Amiri",var(--f-ar);font-weight:700}
+#mushaf .msbes{text-align:center;color:#1b1b1b}
+#mushaf .msload{display:grid;place-items:center;height:100%;font:600 15px var(--f-ui);color:#6b5320}
+#mushaf .msfoot{display:flex;align-items:center;justify-content:space-between;padding:6px 16px 10px;font:500 15px var(--f-ui);color:#555}
+#mushaf .msfoot b{color:#222}
+#mushaf .msfb{display:flex;gap:4px}
+#mushaf .msfb button{width:42px;height:42px;border:0;background:transparent;color:#8a6d2f;display:grid;place-items:center;border-radius:50%;cursor:pointer}
+#mushaf .msfb button svg{width:22px;height:22px}
+#mushaf .msfb button[aria-pressed="true"]{color:#c23e2d}
+#mushaf .msfb button[disabled]{opacity:.3}
+#mushaf .msbit{margin:0 16px 10px}
+#mushaf .msact{position:absolute;left:10px;right:10px;bottom:calc(64px + env(safe-area-inset-bottom,0px));max-width:560px;margin:0 auto;background:#fff;border:1px solid #d9cba6;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.22);padding:12px 14px;font-family:var(--f-ui);max-height:45vh;overflow:auto}
+#mushaf .msah{display:flex;justify-content:space-between;align-items:center;color:#6b5320}
+#mushaf .msah button{border:0;background:transparent;font-size:24px;color:#888;cursor:pointer}
+#mushaf .msml{margin:6px 0;line-height:1.55;font-size:14.5px;color:#1b1b1b}#mushaf .msml b{color:#1f4fa3}
+#mushaf .msok{margin:0 0 8px;font-style:italic;color:#0F7F79;font-size:13.5px;line-height:1.5}
+#mushaf .msab{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+#mushaf .msab button{display:flex;flex-direction:column;align-items:center;gap:3px;border:1px solid #e3d8bd;background:#faf6ec;border-radius:12px;padding:8px 2px;font:600 11.5px var(--f-ui);color:#4a3a12;cursor:pointer}
+#mushaf .msab button svg{width:20px;height:20px}
+#mushaf .msab button[aria-pressed="true"]{color:#c23e2d}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) #mushaf{background:#efe8d6} }
 </style>
 </head>
 <body>
@@ -1187,7 +1233,7 @@ function hicri(date,tz){
   try{ const p=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{timeZone:tz,day:"numeric",month:"numeric",year:"numeric"}).formatToParts(date); const g=t=>parseInt(p.find(x=>x.type===t).value,10);
     const y=g("year"), m=g("month"), d=g("day"); if(!(m>=1&&m<=12)) return ""; return d+" "+HICRI_AY[m-1]+" "+y; }catch(e){ return ""; }
 }
-const APP_VER="v.21";
+const APP_VER="v.22";
 const RENKLER=[["mavi","İznik mavisi","#1E52AE","#0F3478"],["yesil","Ravza yeşili","#147A5C","#0A4936"],["turkuaz","Çini turkuazı","#0C8590","#064D55"],["bordo","Osmanlı bordosu","#8C2236","#56111F"],["gece","Gece ve altın","#1C2B50","#E2BC5E"],["mor","Lavanta","#5A45A6","#34266B"],["safir","Safir","#2C3794","#161D5C"],["zeytin","Zeytin dalı","#5E6E2A","#384216"],["kahve","Türk kahvesi","#6B4027","#3F2414"],["gul","Gül kurusu","#A85A72","#6E3044"],["safak","Şafak","#C0601F","#7C3210"],["antrasit","Antrasit","#363B43","#1C1F24"],["gumus","Gümüş","#C4CAD3","#5B6573"],["siyahbeyaz","Siyah beyaz","#111111","#FFFFFF"]];
 function applyTheme(){
   const r=document.documentElement;
@@ -2598,22 +2644,101 @@ function kWatch() { if (kIO) kIO.disconnect(); if (!("IntersectionObserver" in w
 main.addEventListener("click", e => { if (tab !== "kuran") return; const b = e.target.closest("button"); if (!b) return; const d = b.dataset;
   if (d.kdl) { if (KU.dl && KU.dl.fail) KU.dl = null; kIndir(); return; }
   if (d.kv) { if (d.kv === "oku") return; kGo(d.kv); return; }
-  if (d.ks) { kOpenSure(+d.ks); return; }
-  if (d.kgo) { const [s, a] = d.kgo.split(":").map(Number); kOpenSure(s, a); return; }
-  if (d.kp) { kOpenPage(+d.kp, KU.hat && KU.v === "oku"); return; }
-  if (d.khat) { kOpenPage(S.kHat.p, true, "home"); return; }
+  if (d.ks) { if (KU.v === "oku") kOpenSure(+d.ks); else msOpen(kPage(+d.ks, 1)); return; }
+  if (d.kgo) { const [s, a] = d.kgo.split(":").map(Number); if (KU.v === "oku") kOpenSure(s, a); else msOpen(kPage(s, a), { sel: [s, a] }); return; }
+  if (d.kp) { if (KU.v === "oku") kOpenPage(+d.kp, KU.hat); else msOpen(+d.kp); return; }
+  if (d.khat) { msOpen(S.kHat.p, { hat: true }); return; }
   if (d.khbit) { S.kHat.bitti = (S.kHat.bitti || 0) + 1; S.kHat.p = 1; save(); toast("Hatminiz kabul olsun 🤲 · Yeni hatim 1. sayfadan başladı"); kGo("home"); return; }
-  if (d.kpgo) { const v = +(document.getElementById("kPg") || {}).value; if (v >= 1 && v <= 604) kOpenPage(v, false, "sayfalar"); else toast("1 ile 604 arasında bir sayfa yazın"); return; }
+  if (d.kpgo) { const v = +(document.getElementById("kPg") || {}).value; if (v >= 1 && v <= 604) msOpen(v); else toast("1 ile 604 arasında bir sayfa yazın"); return; }
   if (d.kgor) { S.kGor = d.kgor; save(); const top = document.querySelector("#main .kay"); KU.keep = true; kRender(); kWatch(); return; }
   if (d.kb) { const [s, a] = d.kb.split(":").map(Number); kSt(); const i = S.kAyr.findIndex(x => x.s === s && x.a === a); if (i >= 0) { S.kAyr.splice(i, 1); toast("Ayraç kaldırıldı"); } else { S.kAyr.push({ s, a, t: Date.now() }); toast("Ayraç eklendi"); } save();
     if (KU.v === "ayrac") { KU.keep = true; kRender(); } else { b.setAttribute("aria-pressed", i < 0); b.innerHTML = i < 0 ? KICO.ayrOn : KICO.ayr; } return; }
   if (d.kc) { const [s, a] = d.kc.split(":").map(Number), r = kSure(s) && kSure(s)[a - 1]; if (!r) return; const t = r[1] + "\n\n" + r[3] + "\n(" + kName(s) + " Sûresi, " + a + ". âyet)";
     (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast("Âyet kopyalandı"), () => toast("Kopyalanamadı")); return; } });
 main.addEventListener("input", e => { if (tab === "kuran" && e.target.id === "kQ") { KU.q = e.target.value; clearTimeout(kSonT); const pos = e.target.selectionStart; render(); const i = document.getElementById("kQ"); if (i) { i.focus(); try { i.setSelectionRange(pos, pos); } catch (er) { } } } });
-main.addEventListener("keydown", e => { if (tab === "kuran" && e.target.id === "kPg" && e.key === "Enter") { const v = +e.target.value; if (v >= 1 && v <= 604) kOpenPage(v, false, "sayfalar"); } });
+main.addEventListener("keydown", e => { if (tab === "kuran" && e.target.id === "kPg" && e.key === "Enter") { const v = +e.target.value; if (v >= 1 && v <= 604) msOpen(v); } });
 /* Dualar ve İlmihal: tek çatı (üstte iki büyük sekme) */
 function duaIlmSeg() { return '<div class="seg duailm" role="group" aria-label="Bölüm"><button data-go="dualar" aria-pressed="' + (tab === "dualar") + '">Dualar ve Sûreler</button><button data-go="rehber" aria-pressed="' + (tab === "rehber") + '">İlmihal</button></div>'; }
-try { window.__zk = { ku: () => KU, st: () => S, kGo, kOpenSure, kOpenPage, go: t => go(t) }; } catch (e) { }
+try { window.__zk = { ms: (p, o) => msOpen(p, o), ku: () => KU, st: () => S, kGo, kOpenSure, kOpenPage, go: t => go(t) }; } catch (e) { }
+
+/* ================= MUSHAF GÖRÜNÜMÜ (v.22) =================
+   Sûreler, Cüzler, Sayfalar, Hatim ve Hızlı Erişim'den açılınca tam ekran
+   mushaf sayfası: süslü çerçeve, sûre başlığı kartuşu, âyet gülleri,
+   dokununca yeşil vurgu + işlem çubuğu (Meal · Ayraç · Kopyala · Dinle),
+   altta "Sayfa n, Cüz j" · Dinle · Ayraç, kaydırarak sayfa çevirme. */
+const MS = { p: 1, hat: false, sel: null, aud: null, playing: null, el: null };
+const KFONT_Q = '"Amiri Quran","Amiri",var(--f-ar)';
+(function () { try { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap"; document.head.appendChild(l); } catch (e) { } })();
+function msGul(n) { return '<span class="msgul" aria-label="' + n + '. âyet"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="#2f6fcf" stroke="#173f86" stroke-width="1.2"><path d="M20 1.5l4.2 6.1 7.1-2.1.6 7.4 6.6 3.3-4.1 6.1 4.1 6.1-6.6 3.3-.6 7.4-7.1-2.1L20 38.5l-4.2-6.1-7.1 2.1-.6-7.4-6.6-3.3 4.1-6.1-4.1-6.1 6.6-3.3.6-7.4 7.1 2.1z"/></g><circle cx="20" cy="20" r="10.5" fill="#f3efe2" stroke="#173f86" stroke-width="1"/></svg><b>' + toAr(n) + '</b></span>'; }
+function msKartus(s) { const [n, ar, t] = KMETA.s[s - 1];
+  return '<div class="mskar"><svg viewBox="0 0 320 54" preserveAspectRatio="none" aria-hidden="true"><path d="M16 27C16 12 30 6 44 6h232c14 0 28 6 28 21s-14 21-28 21H44C30 48 16 42 16 27z" fill="#efe6cf" stroke="#8a6d2f" stroke-width="2"/><path d="M2 27l14-12v24zM318 27l-14-12v24z" fill="#1f4fa3"/><path d="M24 27c0-11 10-15 20-15h232c10 0 20 4 20 15s-10 15-20 15H44c-10 0-20-4-20-15z" fill="none" stroke="#1f4fa3" stroke-width="1"/></svg><span lang="ar">سُورَةُ ' + ar.replace(/^سورة\s*/, "") + (t === 1 ? ' · مَكِّيَّةٌ' : ' · مَدَنِيَّةٌ') + '</span></div>'; }
+function msSayfa(p) { const i0 = KPI[p - 1], i1 = p < 604 ? KPI[p] : KCUM[114]; let h = "", open = false;
+  for (let i = i0; i < i1; i++) { const [s, a] = kRef(i), rows = kSure(s); if (!rows) return null; const r = rows[a - 1];
+    if (a === 1) { if (open) { h += "</p>"; open = false; } h += msKartus(s); if (s !== 1 && s !== 9) h += '<div class="msbes" lang="ar">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>'; }
+    if (!open) { h += '<p class="mstx" lang="ar" dir="rtl">'; open = true; }
+    h += '<span class="msay' + (kSec(s, a) ? " mssec" : "") + '" data-s="' + s + '" data-a="' + a + '">' + esc(r[1]) + (kSec(s, a) ? ' <span class="mssj">۩</span>' : '') + ' ' + msGul(a) + '</span> '; }
+  if (open) h += "</p>"; return h; }
+function msOpen(p, o) { o = o || {}; kSt(); p = Math.max(1, Math.min(604, p | 0));
+  if (!kHazir()) { toast("Önce Kur'ân-ı Kerîm'i indirin (bir kez, ~1 MB)"); kGo("home"); setTimeout(() => { const d = document.getElementById("kdl"); if (d) d.scrollIntoView({ block: "center", behavior: "smooth" }); }, 60); return; } MS.p = p; MS.hat = !!o.hat; MS.sel = o.sel || null;
+  let el = document.getElementById("mushaf"); if (!el) { el = document.createElement("div"); el.id = "mushaf"; document.body.appendChild(el); msBind(el); } MS.el = el; el.hidden = false; document.body.classList.add("msopen");
+  try { history.pushState({ ms: 1 }, "", "#kuran"); } catch (e) { } msDraw(); }
+function msClose() { msStop(); const el = document.getElementById("mushaf"); if (el) el.hidden = true; document.body.classList.remove("msopen"); if (tab === "kuran") { KU.keep = true; kRender(); } }
+function msDraw() { const el = MS.el, p = MS.p, j = kJuzOfPage(p), [s0] = KMETA.p[p - 1], i0 = KPI[p - 1], i1 = p < 604 ? KPI[p] : KCUM[114], ss = new Set(); for (let i = i0; i < i1; i++) ss.add(kRef(i)[0]);
+  const on = S.kAyr.some(b => kPage(b.s, b.a) === p);
+  if (![...ss].every(s => kSure(s))) { el.innerHTML = msChrome(p, j, on, '<div class="msload">Yükleniyor…</div>'); Promise.all([...ss].map(s => kPart(KMETA.pm[s - 1]))).then(() => { if (!el.hidden && MS.p === p) msDraw(); }).catch(() => { }); return; }
+  el.innerHTML = msChrome(p, j, on, msSayfa(p)); msFit(); msMark();
+  const [fs, fa] = KMETA.p[p - 1]; S.kSon = { s: fs, a: fa, t: Date.now() }; save();
+  if (MS.sel) { const t = el.querySelector('.msay[data-s="' + MS.sel[0] + '"][data-a="' + MS.sel[1] + '"]'); if (t) msPick(t); } }
+function msChrome(p, j, on, body) { const [s] = KMETA.p[p - 1];
+  return '<div class="msbar"><button class="msx" data-ms="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 4v6H4M14 20v-6h6M10 10L3 3M14 14l7 7"/></svg></button><span class="mstt">' + esc(kName(s)) + ' Sûresi' + (MS.hat ? ' · <b>Hatim</b>' : '') + '</span><button class="msx" data-ms="meal" aria-label="Meal ile oku">Meal</button></div>' +
+    '<div class="msstage"><div class="msframe"><div class="msin"><div class="mspage" id="mspage">' + body + '</div></div></div></div>' +
+    '<div class="msfoot"><span>Sayfa <b>' + p + '</b>, Cüz <b>' + j + '</b></span><span class="msfb"><button data-ms="onceki" aria-label="Önceki sayfa"' + (p <= 1 ? " disabled" : "") + '>' + KICO.ileri + '</button><button data-ms="dinle" aria-label="Dinle" aria-pressed="' + !!MS.playing + '">' + (MS.playing ? I.stop : I.play) + '</button><button data-ms="ayrac" aria-label="Sayfaya ayraç" aria-pressed="' + on + '">' + (on ? KICO.ayrOn : KICO.ayr) + '</button><button data-ms="sonraki" aria-label="Sonraki sayfa"' + (p >= 604 ? " disabled" : "") + '>' + KICO.geri + '</button></span></div>' +
+    (MS.hat && p === 604 ? '<button class="btn primary msbit" data-ms="bitir">Hatmi tamamladım</button>' : '') + '<div class="msact" hidden></div>'; }
+/* yazıyı sayfaya sığdır (kaydırmadan tek bakışta) */
+function msFit() { const pg = document.getElementById("mspage"); if (!pg) return; const box = pg.parentElement, H = box.clientHeight - 6; let lo = 14, hi = 40, best = 14;
+  for (let k = 0; k < 9; k++) { const m = (lo + hi) / 2; pg.style.fontSize = m + "px"; if (pg.scrollHeight <= H) { best = m; lo = m; } else hi = m; } pg.style.fontSize = best + "px"; pg.classList.toggle("msscroll", pg.scrollHeight > H + 2); }
+function msMark() { if (!MS.el) return; MS.el.querySelectorAll(".msay").forEach(x => { const k = +x.dataset.s * 1000 + +x.dataset.a; x.classList.toggle("msplay", MS.playing === k); }); }
+function msGo(p) { if (p < 1 || p > 604) return; if (MS.hat && p === S.kHat.p + 1) { S.kHat.p = p; S.kHat.gun = S.kHat.gun || {}; const g = kGun(); S.kHat.gun[g] = (S.kHat.gun[g] || 0) + 1; save(); }
+  MS.p = p; MS.sel = null; msHide(); msDraw(); }
+function msPick(t) { MS.el.querySelectorAll(".msay.mssel").forEach(x => x.classList.remove("mssel")); t.classList.add("mssel"); const s = +t.dataset.s, a = +t.dataset.a; MS.sel = [s, a];
+  const on = S.kAyr.some(b => b.s === s && b.a === a), r = kSure(s)[a - 1], bar = MS.el.querySelector(".msact");
+  bar.innerHTML = '<div class="msah"><b>' + esc(kName(s)) + ' ' + a + '. âyet</b><button data-ms="kapa" aria-label="Kapat">×</button></div><p class="msml"><b>' + a + '.</b> ' + esc(r[3]) + '</p><p class="msok">' + esc(r[2]) + '</p>' +
+    '<div class="msab"><button data-ms="ayet-ayrac" aria-pressed="' + on + '">' + (on ? KICO.ayrOn : KICO.ayr) + '<span>Ayraç</span></button><button data-ms="ayet-kopya">' + KICO.kopya + '<span>Kopyala</span></button><button data-ms="ayet-dinle">' + I.play + '<span>Buradan dinle</span></button><button data-ms="ayet-meal">' + KICO.sayfa + '<span>Meal sayfası</span></button></div>';
+  bar.hidden = false; }
+function msHide() { if (!MS.el) return; MS.el.querySelectorAll(".msay.mssel").forEach(x => x.classList.remove("mssel")); const b = MS.el.querySelector(".msact"); if (b) b.hidden = true; MS.sel = null; }
+/* sesli okuma: âyet âyet, sayfa bitince sonrakine geçer */
+function msStop() { if (MS.aud) { try { MS.aud.pause(); } catch (e) { } MS.aud = null; } MS.playing = null; if (MS.el && !MS.el.hidden) { const b = MS.el.querySelector('[data-ms="dinle"]'); if (b) { b.innerHTML = I.play; b.setAttribute("aria-pressed", "false"); } msMark(); } }
+function msPlay(s, a) { msStop(); if (typeof stopPlay === "function") try { stopPlay(); } catch (e) { }
+  const step = (s, a) => { if (s > 114) { msStop(); return; } const pg = kPage(s, a); if (pg !== MS.p) { MS.p = pg; msDraw(); }
+    const au = new Audio(ayahUrl(kIdx(s, a) + 1)); MS.aud = au; MS.playing = s * 1000 + a; msMark(); const b = MS.el.querySelector('[data-ms="dinle"]'); if (b) { b.innerHTML = I.stop; b.setAttribute("aria-pressed", "true"); }
+    const t = MS.el.querySelector('.msay[data-s="' + s + '"][data-a="' + a + '"]'); if (t) t.scrollIntoView({ block: "nearest" });
+    au.onended = () => { if (MS.aud !== au) return; const n = a < KMETA.s[s - 1][3] ? [s, a + 1] : [s + 1, 1]; step(n[0], n[1]); };
+    au.onerror = () => { if (MS.aud !== au) return; msStop(); toast("Ses açılamadı · internet bağlantısı gerekir"); };
+    au.play().catch(() => { msStop(); toast("Ses açılamadı · internet bağlantısı gerekir"); }); };
+  step(s, a); }
+function msBind(el) {
+  el.addEventListener("click", e => { const b = e.target.closest("[data-ms]");
+    if (!b) { const t = e.target.closest(".msay"); if (t) { if (t.classList.contains("mssel")) msHide(); else msPick(t); } else if (!e.target.closest(".msact")) msHide(); return; }
+    const k = b.dataset.ms, sel = MS.sel;
+    if (k === "kapat") { if (history.state && history.state.ms) history.back(); else msClose(); return; }
+    if (k === "onceki") { msGo(MS.p - 1); return; } if (k === "sonraki") { msGo(MS.p + 1); return; }
+    if (k === "kapa") { msHide(); return; }
+    if (k === "dinle") { if (MS.playing) msStop(); else { const [s, a] = KMETA.p[MS.p - 1]; msPlay(s, a); } return; }
+    if (k === "ayrac") { const [s, a] = KMETA.p[MS.p - 1], i = S.kAyr.findIndex(x => kPage(x.s, x.a) === MS.p); if (i >= 0) { S.kAyr = S.kAyr.filter(x => kPage(x.s, x.a) !== MS.p); toast("Sayfa ayracı kaldırıldı"); } else { S.kAyr.push({ s, a, t: Date.now() }); toast("Sayfaya ayraç eklendi"); } save(); const on = i < 0; b.setAttribute("aria-pressed", on); b.innerHTML = on ? KICO.ayrOn : KICO.ayr; return; }
+    if (k === "meal") { const [s, a] = sel || KMETA.p[MS.p - 1]; msStop(); const el2 = document.getElementById("mushaf"); el2.hidden = true; document.body.classList.remove("msopen"); kOpenSure(s, a, "home"); return; }
+    if (k === "bitir") { S.kHat.bitti = (S.kHat.bitti || 0) + 1; S.kHat.p = 1; save(); toast("Hatminiz kabul olsun 🤲 · Yeni hatim 1. sayfadan başladı"); msClose(); return; }
+    if (!sel) return; const [s, a] = sel;
+    if (k === "ayet-ayrac") { const i = S.kAyr.findIndex(x => x.s === s && x.a === a); if (i >= 0) { S.kAyr.splice(i, 1); toast("Ayraç kaldırıldı"); } else { S.kAyr.push({ s, a, t: Date.now() }); toast("Ayraç eklendi"); } save(); b.setAttribute("aria-pressed", i < 0); b.innerHTML = (i < 0 ? KICO.ayrOn : KICO.ayr) + "<span>Ayraç</span>"; return; }
+    if (k === "ayet-kopya") { const r = kSure(s)[a - 1], t = r[1] + "\n\n" + r[3] + "\n(" + kName(s) + " Sûresi, " + a + ". âyet)"; (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast("Âyet kopyalandı"), () => toast("Kopyalanamadı")); return; }
+    if (k === "ayet-dinle") { msHide(); msPlay(s, a); return; }
+    if (k === "ayet-meal") { msStop(); MS.el.hidden = true; document.body.classList.remove("msopen"); kOpenSure(s, a, "home"); return; } });
+  /* parmakla sayfa çevirme: sağa kaydır = sonraki sayfa (Arapça kitap yönü), sola = önceki */
+  let sx = 0, sy = 0, st = 0, ok = false;
+  el.addEventListener("touchstart", e => { if (e.touches.length !== 1 || e.target.closest(".msact")) { ok = false; return; } sx = e.touches[0].clientX; sy = e.touches[0].clientY; st = Date.now(); ok = true; }, { passive: true });
+  el.addEventListener("touchend", e => { if (!ok) return; ok = false; const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy; if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5 && Date.now() - st < 700) { msGo(dx > 0 ? MS.p + 1 : MS.p - 1); } }, { passive: true });
+  addEventListener("keydown", e => { if (el.hidden) return; if (e.key === "ArrowLeft") msGo(MS.p + 1); else if (e.key === "ArrowRight") msGo(MS.p - 1); else if (e.key === "Escape") msClose(); });
+  addEventListener("popstate", () => { if (!el.hidden) msClose(); });
+  addEventListener("resize", () => { if (!el.hidden) msFit(); }); }
 
 function render(){
   renderTabs();
