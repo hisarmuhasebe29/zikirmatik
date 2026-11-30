@@ -663,10 +663,14 @@ body.msopen{overflow:hidden}
 #mushaf .msmeal{border:1px solid var(--m-khaki)}
 #mushaf .mstt{font:600 14px var(--f-ui);color:#6b5d3e}
 #mushaf .msstage{flex:1;min-height:0;display:flex;align-items:stretch;justify-content:center;padding:4px 6px}
-/* çerçeve: dış haki örgü + mavi süsleme bandı + iç haki çizgi + beyaz kâğıt */
-#mushaf .msframe{width:100%;max-width:600px;display:flex;padding:7px;background:var(--m-khaki) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14'%3E%3Cpath d='M0 7 Q3.5 0 7 7 T14 7' fill='none' stroke='%23574b33' stroke-width='1.6'/%3E%3Cpath d='M0 7 Q3.5 14 7 7 T14 7' fill='none' stroke='%23f1ead7' stroke-width='1'/%3E%3C/svg%3E");box-shadow:0 0 0 1.5px #574b33,0 6px 18px rgba(0,0,0,.16)}
-#mushaf .msin{flex:1;display:flex;padding:9px;background:var(--m-blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' fill='%231f4fa3'/%3E%3Cpath d='M13 2c2.6 3.4 2.6 7.6 0 11-2.6-3.4-2.6-7.6 0-11zM13 24c-2.6-3.4-2.6-7.6 0-11 2.6 3.4 2.6 7.6 0 11zM2 13c3.4-2.6 7.6-2.6 11 0-3.4 2.6-7.6 2.6-11 0zM24 13c-3.4 2.6-7.6 2.6-11 0 3.4-2.6 7.6-2.6 11 0z' fill='%233d82d8' stroke='%23f4efe1' stroke-width='.6'/%3E%3Ccircle cx='13' cy='13' r='2.4' fill='%23ea7a2f' stroke='%23f4efe1' stroke-width='.6'/%3E%3Ccircle cx='0' cy='0' r='2' fill='%23f4efe1'/%3E%3Ccircle cx='26' cy='0' r='2' fill='%23f4efe1'/%3E%3Ccircle cx='0' cy='26' r='2' fill='%23f4efe1'/%3E%3Ccircle cx='26' cy='26' r='2' fill='%23f4efe1'/%3E%3C/svg%3E");box-shadow:inset 0 0 0 1.5px #574b33}
-#mushaf .mspage{flex:1;min-height:0;overflow:hidden;background:var(--m-paper);box-shadow:0 0 0 1.5px #574b33,0 0 0 4px var(--m-cream),0 0 0 5.5px #574b33;padding:8px 10px;font-family:"Amiri Quran","Amiri",var(--f-ar);font-size:22px;display:flex;flex-direction:column;justify-content:center;--lh:40px}
+/* çerçeve (v.25): dış örgü kenar · altın çizgi · tezhip deseni bandı · köşe gülleri · çift çizgili kâğıt */
+#mushaf .msframe{position:relative;width:100%;max-width:600px;display:flex;padding:5px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Crect width='12' height='12' fill='%23c2b392'/%3E%3Cpath d='M0 6 Q3 0 6 6 T12 6' fill='none' stroke='%236e5f3e' stroke-width='2.2'/%3E%3Cpath d='M0 6 Q3 12 6 6 T12 6' fill='none' stroke='%23f4ecd6' stroke-width='1.2'/%3E%3C/svg%3E");border-radius:3px;box-shadow:0 0 0 1px #5a4b2c,0 8px 22px rgba(0,0,0,.18)}
+#mushaf .msin{flex:1;display:flex;padding:10px;background:#173d86 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23173d86'/%3E%3Cg fill='none' stroke='%23d8b45c' stroke-width='.9'%3E%3Ccircle cx='16' cy='16' r='10.5'/%3E%3Ccircle cx='0' cy='0' r='5.5'/%3E%3Ccircle cx='32' cy='0' r='5.5'/%3E%3Ccircle cx='0' cy='32' r='5.5'/%3E%3Ccircle cx='32' cy='32' r='5.5'/%3E%3C/g%3E%3Cg fill='%234c8fe0' stroke='%23eaf2fd' stroke-width='.5'%3E%3Cpath d='M16 5.5c2.6 2.8 2.6 6.2 0 8.5-2.6-2.3-2.6-5.7 0-8.5z'/%3E%3Cpath d='M16 26.5c-2.6-2.8-2.6-6.2 0-8.5 2.6 2.3 2.6 5.7 0 8.5z'/%3E%3Cpath d='M5.5 16c2.8-2.6 6.2-2.6 8.5 0-2.3 2.6-5.7 2.6-8.5 0z'/%3E%3Cpath d='M26.5 16c-2.8 2.6-6.2 2.6-8.5 0 2.3-2.6 5.7-2.6 8.5 0z'/%3E%3C/g%3E%3Cg fill='%232f6ccc' stroke='%23eaf2fd' stroke-width='.4'%3E%3Cpath d='M9 9c3 .2 4.8 1.9 5 5-3-.2-4.8-1.9-5-5z'/%3E%3Cpath d='M23 9c-3 .2-4.8 1.9-5 5 3-.2 4.8-1.9 5-5z'/%3E%3Cpath d='M9 23c3-.2 4.8-1.9 5-5-3 .2-4.8 1.9-5 5z'/%3E%3Cpath d='M23 23c-3-.2-4.8-1.9-5-5 3 .2 4.8 1.9 5 5z'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='3' fill='%23e9722a' stroke='%23fff3e6' stroke-width='.8'/%3E%3Ccircle cx='16' cy='16' r='1.1' fill='%23fff3e6'/%3E%3Cg fill='%23e9722a'%3E%3Ccircle cx='0' cy='0' r='2'/%3E%3Ccircle cx='32' cy='0' r='2'/%3E%3Ccircle cx='0' cy='32' r='2'/%3E%3Ccircle cx='32' cy='32' r='2'/%3E%3C/g%3E%3C/svg%3E") center/16px 16px;box-shadow:inset 0 0 0 1.5px #d8b45c,inset 0 0 0 2.5px #5a4b2c}
+#mushaf .mscor{position:absolute;width:30px;height:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23173d86' stroke='%23d8b45c' stroke-width='1.6'/%3E%3Cg fill='%234c8fe0' stroke='%23eaf2fd' stroke-width='.6'%3E%3Cpath d='M20 3c4 4 4 9 0 12-4-3-4-8 0-12z'/%3E%3Cpath d='M20 37c-4-4-4-9 0-12 4 3 4 8 0 12z'/%3E%3Cpath d='M3 20c4-4 9-4 12 0-3 4-8 4-12 0z'/%3E%3Cpath d='M37 20c-4 4-9 4-12 0 3-4 8-4 12 0z'/%3E%3C/g%3E%3Cg fill='%23d8b45c'%3E%3Cpath d='M8 8c4 .3 6.5 2.5 7 7-4-.3-6.5-2.5-7-7z'/%3E%3Cpath d='M32 8c-4 .3-6.5 2.5-7 7 4-.3 6.5-2.5 7-7z'/%3E%3Cpath d='M8 32c4-.3 6.5-2.5 7-7-4 .3-6.5 2.5-7 7z'/%3E%3Cpath d='M32 32c-4-.3-6.5-2.5-7-7 4 .3 6.5 2.5 7 7z'/%3E%3C/g%3E%3Ccircle cx='20' cy='20' r='5' fill='%23e9722a' stroke='%23fff3e6' stroke-width='1'/%3E%3Ccircle cx='20' cy='20' r='1.8' fill='%23fff3e6'/%3E%3C/svg%3E") center/contain no-repeat;z-index:2;filter:drop-shadow(0 1px 1px rgba(0,0,0,.3))}
+#mushaf .mscor.tl{top:-4px;left:-4px}#mushaf .mscor.tr{top:-4px;right:-4px}#mushaf .mscor.bl{bottom:-4px;left:-4px}#mushaf .mscor.br{bottom:-4px;right:-4px}
+#mushaf .mspage{flex:1;min-height:0;overflow:hidden;background:var(--m-paper);box-shadow:0 0 0 1.5px #5a4b2c,0 0 0 3.5px #d8b45c,0 0 0 5px #173d86,inset 0 0 0 1px rgba(216,180,92,.55),inset 0 0 0 4px var(--m-paper),inset 0 0 0 5px rgba(23,61,134,.35);padding:9px 11px;font-family:"Amiri Quran","Amiri",var(--f-ar);font-size:22px;display:flex;flex-direction:column;justify-content:center;--lh:40px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+#mushaf .mspage.msscroll{overflow-y:auto;justify-content:flex-start;-webkit-overflow-scrolling:touch}
+#mushaf.msland .msstage{padding:2px 4px}#mushaf.msland .msbar{padding-top:2px}#mushaf.msland .msfoot{padding:2px 12px 4px}
 #mushaf .mspage.msin-r{animation:msInR .28s ease-out}#mushaf .mspage.msin-l{animation:msInL .28s ease-out}
 @keyframes msInR{from{opacity:.2;transform:translateX(-18px)}to{opacity:1;transform:none}}@keyframes msInL{from{opacity:.2;transform:translateX(18px)}to{opacity:1;transform:none}}
 #mushaf .msln{display:flex;width:100%;min-width:0;justify-content:space-between;align-items:center;direction:rtl;white-space:nowrap;height:var(--lh);line-height:var(--lh);flex:none}
@@ -726,6 +730,44 @@ body.msopen{overflow:hidden}
 #mushaf .msseg button[aria-pressed="true"],#mushaf .mshoca button[aria-pressed="true"]{background:#1f4fa3;border-color:#1f4fa3;color:#fff}
 .kuran .kmealseg button{font-size:13px}
 .kuran .kpg small{font-size:10px;font-weight:500;color:var(--muted)}
+/* v.25 Okuma Planım */
+.plcard{display:flex;flex-direction:column;gap:12px}
+.plch{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.plch>div{display:flex;flex-direction:column;gap:3px}.plch small{color:var(--muted);font-size:12.5px;line-height:1.4}
+.btn.sm{padding:7px 11px;font-size:13px;border-radius:10px}
+.plvak{display:flex;flex-direction:column;gap:6px}
+.plvh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.plvh small{color:var(--muted);font-size:12.5px}
+.plrow{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid var(--line)}
+.plrow .tnum{flex:none}.plrow.bitti .tnum{background:var(--ok)}.plrow.bitti .plad{color:var(--muted);text-decoration:line-through}
+.plad{flex:1;min-width:0;font-weight:600;font-size:14px;line-height:1.3}
+.plhafta{display:flex;flex-direction:column;gap:8px}
+.plhh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.plhh small{color:var(--muted);font-size:12.5px}
+.plbars{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.plbar{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;color:var(--muted)}
+.plbar span{width:100%;max-width:28px;height:48px;border-radius:8px;background:var(--surface-2);border:1px solid var(--line);display:flex;align-items:flex-end;overflow:hidden}
+.plbar span i{display:block;width:100%;background:linear-gradient(180deg,var(--turq),var(--ok))}
+.plbar.on small{color:var(--cobalt);font-weight:700}.plbar em{font-style:normal;font-variant-numeric:tabular-nums}
+.pldiger{padding:0}.pldiger summary{list-style:none;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;cursor:pointer}
+.pldiger summary small{color:var(--muted);font-weight:500}.pldiger>.list{padding:0 12px 12px}
+.plan .plgunler{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.plan .plgunler button{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:8px 0;font-weight:700;font-size:13px;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:2px}
+.plan .plgunler button small{font-size:11px;color:var(--muted);font-weight:600}
+.plan .plgunler button.bugun{border-color:var(--cobalt)}
+.plan .plgunler button[aria-pressed="true"]{background:var(--cobalt);border-color:var(--cobalt);color:var(--on-accent)}
+.plan .plgunler button[aria-pressed="true"] small{color:var(--on-accent)}
+.plan .plgt{margin:4px 0 0;font-size:18px}.plan .plgt small{font-size:13px;color:var(--cobalt)}
+.plan .plsec{display:flex;flex-direction:column;gap:10px}
+.plan .plchips{display:flex;flex-wrap:wrap;gap:6px}
+.plan .plchips .chip{font-size:12.5px;padding:6px 10px;white-space:normal;text-align:left}
+.plan .plnum{display:flex;gap:8px}
+.plan .plnum input{flex:1;min-width:0;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:15px}
+.plan .plaraclar{display:flex;flex-wrap:wrap;gap:6px}
+.plan .plkat{display:flex;flex-direction:column;gap:0;padding:12px 14px}
+.plan .plgrp{margin:12px 0 4px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.plan .plk{display:flex;align-items:center;gap:8px;padding:7px 0;border-top:1px solid var(--line)}
+.plan .plk .tnum{flex:none}
+.plan .plk button{flex:none;border:1px solid var(--line);background:var(--surface-2);border-radius:9px;padding:7px 9px;font-size:12px;font-weight:700;color:var(--muted)}
+.plan .plk button[aria-pressed="true"]{background:var(--cobalt);border-color:var(--cobalt);color:var(--on-accent)}
 </style>
 </head>
 <body>
@@ -1114,7 +1156,7 @@ const I = {
   chev:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>'
 };
 const TABS = [["sayac","Sayaç"],["vakitler","Namaz Vakitleri"],["dualar","Dualar ve İlmihal"],["hadisler","Hadis-i Şerifler"],["kuran","Kur'an-ı Kerîm"],["tesbihler","Tesbihler"]]; /* v.20: Dualar+İlmihal tek sekme, Kur'an-ı Kerîm eklendi */
-const VIEWS = ["sayac","vakitler","dualar","hadisler","rehber","kuran","kible","esma","tesbihler","zikirler","istatistik","takvim","mubarek","nafile","hatirlatici","kaza"];
+const VIEWS = ["sayac","vakitler","dualar","hadisler","rehber","kuran","plan","kible","esma","tesbihler","zikirler","istatistik","takvim","mubarek","nafile","hatirlatici","kaza"];
 let tab = (location.hash||"").replace("#","");
 if(!VIEWS.includes(tab)) tab = "sayac";
 const MENU_TABS=["istatistik","takvim","mubarek","nafile","hatirlatici","kaza"];
@@ -1123,7 +1165,7 @@ function updateQuick(){ const a=document.getElementById("qSes"), b=document.getE
   if(b){ const on=!!S.settings.vib; b.setAttribute("aria-pressed",on); b.setAttribute("aria-label",on?"Titreşimi kapat":"Titreşimi aç"); } }
 function markHead(){ updateQuick(); [["openKible",["kible"]],["openEsma",["esma"]],["openMenu",MENU_TABS]].forEach(([id,t])=>{ const b=document.getElementById(id); if(b) b.setAttribute("aria-current", t.includes(tab)?"page":"false"); }); }
 function renderTabs(){ markHead();
-  const active = tab==="zikirler" ? "sayac" : tab==="rehber" ? "dualar" : tab, host=document.getElementById("tabs");
+  const active = tab==="zikirler" ? "sayac" : tab==="rehber" ? "dualar" : tab==="plan" ? "tesbihler" : tab, host=document.getElementById("tabs");
   if(!host.querySelector(".tabpill")) host.innerHTML = '<i class="tabpill" aria-hidden="true"></i>'+TABS.map(([k,l])=>'<button data-tab="'+k+'">'+I[k]+'<span>'+l+'</span></button>').join("");
   host.querySelectorAll("[data-tab]").forEach(b=>{ if(b.dataset.tab===active) b.setAttribute("aria-current","page"); else b.removeAttribute("aria-current"); });
   tabPillAt(TABS.findIndex(x=>x[0]===active), true);
@@ -1141,7 +1183,7 @@ function go(t){ if(typeof stopPlay==="function" && t!=="dualar") stopPlay(); tab
    Sayfa parmağı birebir takip eder, yandaki sekme yanından kayarak gelir. */
 /* Yandaki sekmeler boşta önceden hazırlanır; böylece kaydırma başladığında takılma olmaz. */
 let nbPeeks={}, nbTimer=0, swiping=false;
-function nbIdx(){ const a=tab==="zikirler"?"sayac":tab==="rehber"?"dualar":tab; return TABS.findIndex(x=>x[0]===a); }
+function nbIdx(){ const a=tab==="zikirler"?"sayac":tab==="rehber"?"dualar":tab==="plan"?"tesbihler":tab; return TABS.findIndex(x=>x[0]===a); }
 function dropPeeks(){ Object.values(nbPeeks).forEach(el=>el.remove()); nbPeeks={}; }
 function scheduleNeighbors(){ if(swiping) return; clearTimeout(nbTimer); dropPeeks(); if(!("ontouchstart" in window)) return;
   nbTimer=setTimeout(()=>{ if(swiping) return; const i=nbIdx(); if(i<0) return; const host=document.querySelector(".app");
@@ -1265,7 +1307,7 @@ function hicri(date,tz){
   try{ const p=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{timeZone:tz,day:"numeric",month:"numeric",year:"numeric"}).formatToParts(date); const g=t=>parseInt(p.find(x=>x.type===t).value,10);
     const y=g("year"), m=g("month"), d=g("day"); if(!(m>=1&&m<=12)) return ""; return d+" "+HICRI_AY[m-1]+" "+y; }catch(e){ return ""; }
 }
-const APP_VER="v.24";
+const APP_VER="v.25";
 const RENKLER=[["mavi","İznik mavisi","#1E52AE","#0F3478"],["yesil","Ravza yeşili","#147A5C","#0A4936"],["turkuaz","Çini turkuazı","#0C8590","#064D55"],["bordo","Osmanlı bordosu","#8C2236","#56111F"],["gece","Gece ve altın","#1C2B50","#E2BC5E"],["mor","Lavanta","#5A45A6","#34266B"],["safir","Safir","#2C3794","#161D5C"],["zeytin","Zeytin dalı","#5E6E2A","#384216"],["kahve","Türk kahvesi","#6B4027","#3F2414"],["gul","Gül kurusu","#A85A72","#6E3044"],["safak","Şafak","#C0601F","#7C3210"],["antrasit","Antrasit","#363B43","#1C1F24"],["gumus","Gümüş","#C4CAD3","#5B6573"],["siyahbeyaz","Siyah beyaz","#111111","#FFFFFF"]];
 function applyTheme(){
   const r=document.documentElement;
@@ -2537,7 +2579,9 @@ function fsBar(z){
    telefonda saklanır; sonra internetsiz açılır, bir daha sormaz.
    Arapça: Tanzil.net (Uthmânî) · Meal: Ruvvâd Tercüme Merkezi (QuranEnc.com) ·
    Okunuş: Kemenag transliterasyonundan Türkçe harflere uyarlandı · Sayfa/cüz: Medine Mushafı (604 sayfa). */
-try { S.fs = 1; } catch (e) { } /* v.24: yazı boyutu her açılışta %100 başlar (%75 - %110 arası değiştirilebilir) */
+try { S.fs = 1; } catch (e) { }
+const FS_ADIM = [0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1]; /* v.25: %5 adım */
+function fsAdim(z, d) { let i = FS_ADIM.findIndex(x => Math.abs(x - z) < 0.026); if (i < 0) i = FS_ADIM.findIndex(x => x >= z); if (i < 0) i = FS_ADIM.length - 1; return FS_ADIM[Math.max(0, Math.min(FS_ADIM.length - 1, i + d))]; } /* v.24: yazı boyutu her açılışta %100 başlar (%75 - %110 arası değiştirilebilir) */
 const KMETA = {"s":[["Fâtiha","الفاتحة",1,7,1],["Bakara","البقرة",2,286,2],["Âl-i İmrân","آل عمران",2,200,50],["Nisâ","النساء",2,176,77],["Mâide","المائدة",2,120,106],["En'âm","الأنعام",1,165,128],["A'râf","الأعراف",1,206,151],["Enfâl","الأنفال",2,75,177],["Tevbe","التوبة",2,129,187],["Yûnus","يونس",1,109,208],["Hûd","هود",1,123,221],["Yûsuf","يوسف",1,111,235],["Ra'd","الرعد",2,43,249],["İbrâhîm","ابراهيم",1,52,255],["Hicr","الحجر",1,99,262],["Nahl","النحل",1,128,267],["İsrâ","الإسراء",1,111,282],["Kehf","الكهف",1,110,293],["Meryem","مريم",1,98,305],["Tâhâ","طه",1,135,312],["Enbiyâ","الأنبياء",1,112,322],["Hac","الحج",2,78,332],["Mü'minûn","المؤمنون",1,118,342],["Nûr","النور",2,64,350],["Furkân","الفرقان",1,77,359],["Şuarâ","الشعراء",1,227,367],["Neml","النمل",1,93,377],["Kasas","القصص",1,88,385],["Ankebût","العنكبوت",1,69,396],["Rûm","الروم",1,60,404],["Lokmân","لقمان",1,34,411],["Secde","السجدة",1,30,415],["Ahzâb","الأحزاب",2,73,418],["Sebe'","سبإ",1,54,428],["Fâtır","فاطر",1,45,434],["Yâsîn","يس",1,83,440],["Sâffât","الصافات",1,182,446],["Sâd","ص",1,88,453],["Zümer","الزمر",1,75,458],["Mü'min","غافر",1,85,467],["Fussılet","فصلت",1,54,477],["Şûrâ","الشورى",1,53,483],["Zuhruf","الزخرف",1,89,489],["Duhân","الدخان",1,59,496],["Câsiye","الجاثية",1,37,499],["Ahkâf","الأحقاف",1,35,502],["Muhammed","محمد",2,38,507],["Fetih","الفتح",2,29,511],["Hucurât","الحجرات",2,18,515],["Kâf","ق",1,45,518],["Zâriyât","الذاريات",1,60,520],["Tûr","الطور",1,49,523],["Necm","النجم",1,62,526],["Kamer","القمر",1,55,528],["Rahmân","الرحمن",2,78,531],["Vâkıa","الواقعة",1,96,534],["Hadîd","الحديد",2,29,537],["Mücâdele","المجادلة",2,22,542],["Haşr","الحشر",2,24,545],["Mümtehine","الممتحنة",2,13,549],["Saff","الصف",2,14,551],["Cuma","الجمعة",2,11,553],["Münâfikûn","المنافقون",2,11,554],["Tegâbün","التغابن",2,18,556],["Talâk","الطلاق",2,12,558],["Tahrîm","التحريم",2,12,560],["Mülk","الملك",1,30,562],["Kalem","القلم",1,52,564],["Hâkka","الحاقة",1,52,566],["Meâric","المعارج",1,44,568],["Nûh","نوح",1,28,570],["Cin","الجن",1,28,572],["Müzzemmil","المزمل",1,20,574],["Müddessir","المدثر",1,56,575],["Kıyâme","القيامة",1,40,577],["İnsân","الانسان",2,31,578],["Mürselât","المرسلات",1,50,580],["Nebe'","النبإ",1,40,582],["Nâziât","النازعات",1,46,583],["Abese","عبس",1,42,585],["Tekvîr","التكوير",1,29,586],["İnfitâr","الإنفطار",1,19,587],["Mutaffifîn","المطففين",1,36,587],["İnşikâk","الإنشقاق",1,25,589],["Bürûc","البروج",1,22,590],["Târık","الطارق",1,17,591],["A'lâ","الأعلى",1,19,591],["Gâşiye","الغاشية",1,26,592],["Fecr","الفجر",1,30,593],["Beled","البلد",1,20,594],["Şems","الشمس",1,15,595],["Leyl","الليل",1,21,595],["Duhâ","الضحى",1,11,596],["İnşirâh","الشرح",1,8,596],["Tîn","التين",1,8,597],["Alak","العلق",1,19,597],["Kadir","القدر",1,5,598],["Beyyine","البينة",2,8,598],["Zilzâl","الزلزلة",2,8,599],["Âdiyât","العاديات",1,11,599],["Kâria","القارعة",1,11,600],["Tekâsür","التكاثر",1,8,600],["Asr","العصر",1,3,601],["Hümeze","الهمزة",1,9,601],["Fîl","الفيل",1,5,601],["Kureyş","قريش",1,4,602],["Mâûn","الماعون",1,7,602],["Kevser","الكوثر",1,3,602],["Kâfirûn","الكافرون",1,6,603],["Nasr","النصر",2,3,603],["Tebbet","المسد",1,5,603],["İhlâs","الإخلاص",1,4,604],["Felak","الفلق",1,5,604],["Nâs","الناس",1,6,604]],"j":[[1,1],[2,142],[2,253],[3,93],[4,24],[4,148],[5,82],[6,111],[7,88],[8,41],[9,93],[11,6],[12,53],[15,1],[17,1],[18,75],[21,1],[23,1],[25,21],[27,56],[29,46],[33,31],[36,28],[39,32],[41,47],[46,1],[51,31],[58,1],[67,1],[78,1]],"p":[[1,1],[2,1],[2,6],[2,17],[2,25],[2,30],[2,38],[2,49],[2,58],[2,62],[2,70],[2,77],[2,84],[2,89],[2,94],[2,102],[2,106],[2,113],[2,120],[2,127],[2,135],[2,142],[2,146],[2,154],[2,164],[2,170],[2,177],[2,182],[2,187],[2,191],[2,197],[2,203],[2,211],[2,216],[2,220],[2,225],[2,231],[2,234],[2,238],[2,246],[2,249],[2,253],[2,257],[2,260],[2,265],[2,270],[2,275],[2,282],[2,283],[3,1],[3,10],[3,16],[3,23],[3,30],[3,38],[3,46],[3,53],[3,62],[3,71],[3,78],[3,84],[3,92],[3,101],[3,109],[3,116],[3,122],[3,133],[3,141],[3,149],[3,154],[3,158],[3,166],[3,174],[3,181],[3,187],[3,195],[4,1],[4,7],[4,12],[4,15],[4,20],[4,24],[4,27],[4,34],[4,38],[4,45],[4,52],[4,60],[4,66],[4,75],[4,80],[4,87],[4,92],[4,95],[4,102],[4,106],[4,114],[4,122],[4,128],[4,135],[4,141],[4,148],[4,155],[4,163],[4,171],[4,176],[5,3],[5,6],[5,10],[5,14],[5,18],[5,24],[5,32],[5,37],[5,42],[5,46],[5,51],[5,58],[5,65],[5,71],[5,77],[5,83],[5,90],[5,96],[5,104],[5,109],[5,114],[6,1],[6,9],[6,19],[6,28],[6,36],[6,45],[6,53],[6,60],[6,69],[6,74],[6,82],[6,91],[6,95],[6,102],[6,111],[6,119],[6,125],[6,132],[6,138],[6,143],[6,147],[6,152],[6,158],[7,1],[7,12],[7,23],[7,31],[7,38],[7,44],[7,52],[7,58],[7,68],[7,74],[7,82],[7,88],[7,96],[7,105],[7,121],[7,131],[7,138],[7,144],[7,150],[7,156],[7,160],[7,164],[7,171],[7,179],[7,188],[7,196],[8,1],[8,9],[8,17],[8,26],[8,34],[8,41],[8,46],[8,53],[8,62],[8,70],[9,1],[9,7],[9,14],[9,21],[9,27],[9,32],[9,37],[9,41],[9,48],[9,55],[9,62],[9,69],[9,73],[9,80],[9,87],[9,94],[9,100],[9,107],[9,112],[9,118],[9,123],[10,1],[10,7],[10,15],[10,21],[10,26],[10,34],[10,43],[10,54],[10,62],[10,71],[10,79],[10,89],[10,98],[10,107],[11,6],[11,13],[11,20],[11,29],[11,38],[11,46],[11,54],[11,63],[11,72],[11,82],[11,89],[11,98],[11,109],[11,118],[12,5],[12,15],[12,23],[12,31],[12,38],[12,44],[12,53],[12,64],[12,70],[12,79],[12,87],[12,96],[12,104],[13,1],[13,6],[13,14],[13,19],[13,29],[13,35],[13,43],[14,6],[14,11],[14,19],[14,25],[14,34],[14,43],[15,1],[15,16],[15,32],[15,52],[15,71],[15,91],[16,7],[16,15],[16,27],[16,35],[16,43],[16,55],[16,65],[16,73],[16,80],[16,88],[16,94],[16,103],[16,111],[16,119],[17,1],[17,8],[17,18],[17,28],[17,39],[17,50],[17,59],[17,67],[17,76],[17,87],[17,97],[17,105],[18,5],[18,16],[18,21],[18,28],[18,35],[18,46],[18,54],[18,62],[18,75],[18,84],[18,98],[19,1],[19,12],[19,26],[19,39],[19,52],[19,65],[19,77],[19,96],[20,13],[20,38],[20,52],[20,65],[20,77],[20,88],[20,99],[20,114],[20,126],[21,1],[21,11],[21,25],[21,36],[21,45],[21,58],[21,73],[21,82],[21,91],[21,102],[22,1],[22,6],[22,16],[22,24],[22,31],[22,39],[22,47],[22,56],[22,65],[22,73],[23,1],[23,18],[23,28],[23,43],[23,60],[23,75],[23,90],[23,105],[24,1],[24,11],[24,21],[24,28],[24,32],[24,37],[24,44],[24,54],[24,59],[24,62],[25,3],[25,12],[25,21],[25,33],[25,44],[25,56],[25,68],[26,1],[26,20],[26,40],[26,61],[26,84],[26,112],[26,137],[26,160],[26,184],[26,207],[27,1],[27,14],[27,23],[27,36],[27,45],[27,56],[27,64],[27,77],[27,89],[28,6],[28,14],[28,22],[28,29],[28,36],[28,44],[28,51],[28,60],[28,71],[28,78],[28,85],[29,7],[29,15],[29,24],[29,31],[29,39],[29,46],[29,53],[29,64],[30,6],[30,16],[30,25],[30,33],[30,42],[30,51],[31,1],[31,12],[31,20],[31,29],[32,1],[32,12],[32,21],[33,1],[33,7],[33,16],[33,23],[33,31],[33,36],[33,44],[33,51],[33,55],[33,63],[34,1],[34,8],[34,15],[34,23],[34,32],[34,40],[34,49],[35,4],[35,12],[35,19],[35,31],[35,39],[35,45],[36,13],[36,28],[36,41],[36,55],[36,71],[37,1],[37,25],[37,52],[37,77],[37,103],[37,127],[37,154],[38,1],[38,17],[38,27],[38,43],[38,62],[38,84],[39,6],[39,11],[39,22],[39,32],[39,41],[39,48],[39,57],[39,68],[39,75],[40,8],[40,17],[40,26],[40,34],[40,41],[40,50],[40,59],[40,67],[40,78],[41,1],[41,12],[41,21],[41,30],[41,39],[41,47],[42,1],[42,11],[42,16],[42,23],[42,32],[42,45],[42,52],[43,11],[43,23],[43,34],[43,48],[43,61],[43,74],[44,1],[44,19],[44,40],[45,1],[45,14],[45,23],[45,33],[46,6],[46,15],[46,21],[46,29],[47,1],[47,12],[47,20],[47,30],[48,1],[48,10],[48,16],[48,24],[48,29],[49,5],[49,12],[50,1],[50,16],[50,36],[51,7],[51,31],[51,52],[52,15],[52,32],[53,1],[53,27],[53,45],[54,7],[54,28],[54,50],[55,17],[55,41],[55,68],[56,17],[56,51],[56,77],[57,4],[57,12],[57,19],[57,25],[58,1],[58,7],[58,12],[58,22],[59,4],[59,10],[59,17],[60,1],[60,6],[60,12],[61,6],[62,1],[62,9],[63,5],[64,1],[64,10],[65,1],[65,6],[66,1],[66,8],[67,1],[67,13],[67,27],[68,16],[68,43],[69,9],[69,35],[70,11],[70,40],[71,11],[72,1],[72,14],[73,1],[73,20],[74,18],[74,48],[75,20],[76,6],[76,26],[77,20],[78,1],[78,31],[79,16],[80,1],[81,1],[82,1],[83,7],[83,35],[85,1],[86,1],[87,16],[89,1],[89,24],[91,1],[92,15],[95,1],[97,1],[98,8],[100,10],[103,1],[106,1],[109,1],[112,1]],"sj":[[7,206],[13,15],[16,50],[17,109],[19,58],[22,18],[22,77],[25,60],[27,26],[32,15],[38,24],[41,38],[53,62],[84,21],[96,19]],"parts":[["k1.json",358897,113725],["k2.json",482160,152367],["k3.json",434563,139993],["k4.json",454164,151435],["k5.json",485587,158227],["k6.json",480616,154213],["k7.json",229588,78409]],"pm":[1,1,1,2,2,2,2,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7],"ver":"k2","mp":[["m1.json",381526,77732,1,151],["m2.json",386213,82195,152,302],["m3.json",392609,84523,303,453],["m4.json",389278,85070,454,604]],"ep":[["e1.json",111741,37685],["e2.json",145585,48035],["e3.json",138603,46886],["e4.json",147176,51212],["e5.json",155168,51461],["e6.json",150339,49125],["e7.json",67544,24455]]};
 const KCACHE = "kuran-k1"; /* parçalar aynı kayıtta: yeni sürümde yalnız eksik parçalar iner */
 /* Türk mushafı (Hayrat) numaralandırması: sayfa = Medine sayfası − 1 (Fâtiha da 1 gösterilir); her cüz 20 sayfa */
@@ -2760,19 +2804,34 @@ async function msWake(on) { try { if (on && navigator.wakeLock && !MS.wake) MS.w
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && MS.el && !MS.el.hidden) { MS.wake = null; msWake(true); } });
 function msDraw() { const el = MS.el, p = MS.p, j = kJuzOfPage(p), on = S.kAyr.some(b => kPage(b.s, b.a) === p);
   if (!kLay(p)) { el.innerHTML = msChrome(p, j, on, '<div class="msload">Yükleniyor…</div>'); kGetP("m" + kLayI(p), KMETA.mp[kLayI(p) - 1][0]).then(() => { if (!el.hidden && MS.p === p) msDraw(); }).catch(() => { el.querySelector(".msload").textContent = "Sayfa açılamadı. İnternet bağlantısını kontrol edin."; }); return; }
-  el.innerHTML = msChrome(p, j, on, msSayfa(p)); msFit(); msMark();
+  el.innerHTML = msChrome(p, j, on, msSayfa(p)); if (msRO) { msRO.disconnect(); msRO = null; } msFit(); msMark(); msWatchSize(); requestAnimationFrame(() => msFit());
   const [fs, fa] = KMETA.p[p - 1]; S.kSon = { s: fs, a: fa, t: Date.now() }; save();
   if (MS.sel) { const t = el.querySelector('.msw[data-s="' + MS.sel[0] + '"][data-a="' + MS.sel[1] + '"]'); if (t) msPick(+MS.sel[0], +MS.sel[1]); }
   /* yan sayfaların düzenini önceden yükle */ for (const q of [p - 1, p + 1]) if (q >= 1 && q <= 604 && !kLay(q)) kGetP("m" + kLayI(q), KMETA.mp[kLayI(q) - 1][0]).catch(() => { }); }
 function msChrome(p, j, on, body) { const [s] = KMETA.p[p - 1], t = kTP(p);
   return '<div class="msbar"><button class="msx" data-ms="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 4v6H4M14 20v-6h6M10 10L3 3M14 14l7 7"/></svg></button><span class="mstt">' + esc(kName(s)) + ' Sûresi' + (MS.hat ? ' · <b>Hatim</b>' : '') + '</span><span class="msbr"><button class="msx msmeal" data-ms="meal">Meal</button><button class="msx" data-ms="ayar" aria-label="Ayarlar"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></span></div>' +
-    '<div class="msstage"><div class="msframe"><div class="msin"><div class="mspage" id="mspage">' + body + '</div></div></div></div>' +
+    '<div class="msstage"><div class="msframe"><i class="mscor tl"></i><i class="mscor tr"></i><i class="mscor bl"></i><i class="mscor br"></i><div class="msin"><div class="mspage" id="mspage">' + body + '</div></div></div></div>' +
     '<div class="msfoot"><span class="msinfo"><span>Sayfa <b>' + t + '</b>, Cüz <b>' + j + '</b></span><small>' + esc(hoca()[1].split(" · ")[0]) + '</small></span><span class="msfb"><button data-ms="sonraki" aria-label="Sonraki sayfa"' + (p >= 604 ? " disabled" : "") + '>' + KICO.geri + '</button><button class="msplayb" data-ms="dinle" aria-label="Dinle" aria-pressed="' + !!MS.playing + '">' + (MS.playing ? I.stop : I.play) + '</button><button data-ms="ayrac" aria-label="Sayfaya ayraç" aria-pressed="' + on + '">' + (on ? KICO.ayrOn : KICO.ayr) + '</button><button data-ms="onceki" aria-label="Önceki sayfa"' + (p <= 1 ? " disabled" : "") + '>' + KICO.ileri + '</button></span></div>' +
     (MS.hat && p === 604 ? '<button class="btn primary msbit" data-ms="bitir">Hatmi tamamladım</button>' : '') + '<div class="msact" hidden></div><div class="msset" hidden></div>'; }
-/* satırları sayfaya ve ekran genişliğine sığdır */
-function msFit() { const pg = document.getElementById("mspage"); if (!pg) return; const lines = [...pg.querySelectorAll(".msln")], n = Math.max(lines.length, MS.p <= 2 ? 11 : 15), H = pg.clientHeight - 16, lh = H / n;
-  pg.style.setProperty("--lh", lh + "px"); let fs = lh * 0.6; pg.style.fontSize = fs + "px";
-  for (let k = 0; k < 3; k++) { let r = 1; for (const l of lines) { if (l.classList.contains("mshd")) continue; const cw = l.clientWidth, sw = l.scrollWidth; if (sw > cw + 1) r = Math.min(r, cw / sw); } if (r >= 0.999) break; fs = fs * r * 0.99; pg.style.fontSize = fs + "px"; } }
+/* satırları sayfaya sığdır. Dikey: tüm sayfa tek bakışta. Yatay (telefon yan): yazı genişliğe göre büyür, sayfa aşağı kayar; okunan satır korunur */
+function msLand() { return innerWidth > innerHeight * 1.15; }
+function msFit() { const pg = document.getElementById("mspage"); if (!pg) return; const lines = [...pg.querySelectorAll(".msln")], land = msLand(), n = Math.max(lines.length, MS.p <= 2 ? 11 : 15);
+  const cs = getComputedStyle(pg), padV = parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom), H = pg.clientHeight - padV - 2;
+  pg.classList.toggle("msland", land); MS.el.classList.toggle("msland", land);
+  let lh = land ? Math.max(34, Math.min(64, pg.clientWidth / 11)) : Math.max(16, H / n); pg.style.setProperty("--lh", lh + "px"); let fs = lh * 0.6; pg.style.fontSize = fs + "px";
+  for (let k = 0; k < 6; k++) { let r = 1; for (const l of lines) { if (l.classList.contains("mshd")) continue; const cw = l.clientWidth, sw = l.scrollWidth; if (sw > cw) r = Math.min(r, cw / sw); } if (r >= 0.9999) break; fs = fs * r * 0.985; pg.style.fontSize = fs + "px"; }
+  if (land && fs < lh * 0.5) { lh = fs / 0.6; pg.style.setProperty("--lh", lh + "px"); }
+  /* dikeyde güvenlik: toplam yükseklik taşarsa satır yüksekliğini küçült */
+  if (!land) { const tot = lines.length * lh; if (tot > H) { lh = H / lines.length; pg.style.setProperty("--lh", lh + "px"); if (fs > lh * 0.62) { fs = lh * 0.62; pg.style.fontSize = fs + "px"; } } }
+  /* son kontrol: gerçek ölçüme göre taşma varsa küçült (son satır kesilmesin) */
+  if (!land) for (let k = 0; k < 5 && pg.scrollHeight > pg.clientHeight; k++) { const ex = pg.scrollHeight - pg.clientHeight + 1; lh = Math.max(14, lh - ex / Math.max(1, lines.length) - 0.3); pg.style.setProperty("--lh", lh + "px"); if (fs > lh * 0.62) { fs = lh * 0.62; pg.style.fontSize = fs + "px"; } }
+  pg.classList.toggle("msscroll", land || pg.scrollHeight > pg.clientHeight + 2); }
+/* boyut değişince (döndürme, araç çubuğu, yazı tipi yüklenmesi) yeniden sığdır; okunan satırı yerinde tut */
+function msAnchor() { const pg = document.getElementById("mspage"); if (!pg) return null; const sel = MS.playing || MS.sel; if (sel) return { s: sel[0], a: sel[1] }; const lines = [...pg.querySelectorAll(".msln")], top = pg.getBoundingClientRect().top; const i = lines.findIndex(l => l.getBoundingClientRect().bottom > top + 4); return { i: Math.max(0, i) }; }
+function msRestore(an) { const pg = document.getElementById("mspage"); if (!pg || !an) return; let t = null; if (an.s) t = pg.querySelector('.msw[data-s="' + an.s + '"][data-a="' + an.a + '"]'); else t = pg.querySelectorAll(".msln")[an.i]; if (!t) return; if (pg.classList.contains("msscroll")) { const r = t.getBoundingClientRect(), pr = pg.getBoundingClientRect(); pg.scrollTop += r.top - pr.top - (an.s ? pr.height * 0.3 : 0); } }
+let msRO = null, msRT = 0, msLastSz = "";
+function msWatchSize() { if (msRO || !window.ResizeObserver) return; msRO = new ResizeObserver(() => { const el = MS.el; if (!el || el.hidden) return; const sz = innerWidth + "x" + innerHeight; const an = msAnchor(); clearTimeout(msRT); msRT = setTimeout(() => { msFit(); msRestore(an); msLastSz = sz; }, 60); }); const st = document.querySelector("#mushaf .msstage"); if (st) msRO.observe(st); }
+try { document.fonts && document.fonts.ready.then(() => { if (MS.el && !MS.el.hidden) msFit(); }); document.fonts && document.fonts.addEventListener && document.fonts.addEventListener("loadingdone", () => { if (MS.el && !MS.el.hidden) { const an = msAnchor(); msFit(); msRestore(an); } }); } catch (e) { }
 function msMark() { if (!MS.el) return; const pl = MS.playing; MS.el.querySelectorAll(".msw").forEach(x => x.classList.toggle("msplay", !!pl && +x.dataset.s === pl[0] && +x.dataset.a === pl[1])); }
 function msGo(p) { if (p < 1 || p > 604) return; if (MS.hat && p === S.kHat.p + 1) { S.kHat.p = p; S.kHat.gun = S.kHat.gun || {}; const g = kGun(); S.kHat.gun[g] = (S.kHat.gun[g] || 0) + 1; save(); }
   MS.p = p; MS.sel = null; msHide(); const pg = document.getElementById("mspage"), d = p > (MS.lastP || p) ? 1 : -1; MS.lastP = p; msDraw();
@@ -2836,7 +2895,94 @@ function msBind(el) {
   el.addEventListener("touchend", e => { if (!ok) return; ok = false; const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy; if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5 && Date.now() - st < 700) msGo(dx > 0 ? MS.p + 1 : MS.p - 1); }, { passive: true });
   addEventListener("keydown", e => { if (el.hidden) return; if (e.key === "ArrowLeft") msGo(MS.p + 1); else if (e.key === "ArrowRight") msGo(MS.p - 1); else if (e.key === "Escape") msClose(); });
   addEventListener("popstate", () => { if (!el.hidden) msClose(); });
-  addEventListener("resize", () => { if (!el.hidden) msFit(); }); }
+  addEventListener("orientationchange", () => { if (el.hidden) return; const an = msAnchor(); setTimeout(() => { msFit(); msRestore(an); }, 250); }); }
+
+/* ================= OKUMA PLANIM (v.25) =================
+   İki seçenek: "Hepsi her gün" (eskisi gibi) ya da haftalık plan.
+   Haftalık plan: Pazartesi–Pazar, her gün Sabah ve Akşam; numaralı listeden
+   seçilir (1-18 tesbihler, 19-28 temel zikirler, 29+ kendi zikirleriniz).
+   Okunmayanlar ertesi güne devretmez, gün bitince kapanır. Plan her hafta tekrar eder. */
+const PL_GUN = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"], PL_KISA = ["Pzt", "Sal", "Çar", "Per", "Cum", "Cmt", "Paz"];
+const PLV = { gun: 0 };
+function plSt() { if (!S.plan || typeof S.plan !== "object") S.plan = { on: false, d: {} }; if (!S.plan.d) S.plan.d = {}; for (let g = 1; g <= 7; g++) { const x = S.plan.d[g] || (S.plan.d[g] = {}); x.s = (x.s || []).filter(plVar); x.a = (x.a || []).filter(plVar); } if (!S.pLog) S.pLog = {}; return S.plan; }
+/* numaralı katalog: önce tesbihler, sonra temel zikirler, sonra kendi zikirleri */
+function plKat() { const L = []; TESBIHLER.forEach(t => L.push({ id: t.id, ad: t.t || t.tr, grp: "Tesbihler", tes: true }));
+  ZIKIRLER.forEach(z => L.push({ id: z.id, ad: z.tr, grp: "Temel zikirler", tes: false })); (S.custom || []).forEach(z => L.push({ id: z.id, ad: z.tr, grp: "Kendi zikirlerim", tes: false }));
+  L.forEach((x, i) => x.no = i + 1); return L; }
+function plVar(id) { return !!(tById(id) || allZikir().some(z => z.id === id)); }
+function plItem(id) { return plKat().find(x => x.id === id); }
+function plNo(id) { const x = plItem(id); return x ? x.no : "?"; }
+/* bugün: 1 = Pazartesi … 7 = Pazar */
+function plBugun() { const [y, m, d] = localToday(); return ((new Date(y, m - 1, d).getDay() + 6) % 7) + 1; }
+function plGunList(g) { const x = plSt().d[g] || { s: [], a: [] }; return { s: x.s.slice(), a: x.a.slice(), hepsi: [...new Set(x.s.concat(x.a))] }; }
+function plAcik() { const P = plSt(); return P.on && Object.values(P.d).some(x => x.s.length || x.a.length); }
+function plDone(id) { return bitenler().includes(id); }
+/* tamamlanan kayıtları güne göre sakla (haftalık özet için) */
+{ const _b25 = bitir; bitir = function (id) { const r = _b25.apply(this, arguments); try { plSt(); const k = bugunKey(), L = S.pLog[k] || (S.pLog[k] = []); if (!L.includes(id)) L.push(id); const ks = Object.keys(S.pLog).sort(); while (ks.length > 70) delete S.pLog[ks.shift()]; } catch (e) { } return r; }; }
+{ const _g25 = elleGeriAl; elleGeriAl = function (id) { const r = _g25.apply(this, arguments); try { const L = S.pLog && S.pLog[bugunKey()]; if (L) S.pLog[bugunKey()] = L.filter(x => x !== id); } catch (e) { } return r; }; }
+/* temel / kendi zikirleri için "Okudum" ve "Geri al" */
+function plOkudum(id) { if (tById(id)) return elleOkudum(id); if (plDone(id)) return; bitir(id); S.elle ||= {}; S.elle[bugunKey() + "|" + id] = 1; addDaily(id, targetOf(id)); save(); toast("Okundu olarak işaretlendi"); }
+function plGeri(id) { if (tById(id)) return elleGeriAl(id); const k = bugunKey() + "|" + id; S.biten.ids = bitenler().filter(x => x !== id); if (S.elle && S.elle[k]) { delete S.elle[k]; addDaily(id, -targetOf(id)); } const L = S.pLog && S.pLog[bugunKey()]; if (L) S.pLog[bugunKey()] = L.filter(x => x !== id); save(); toast("İşaret kaldırıldı"); }
+/* sayaçta "sıradaki" öneri: plan açıkken yalnız bugünün planı */
+{ const _s25 = siradakiler; siradakiler = function () { const r = _s25.apply(this, arguments); try { if (!plAcik()) return r; const L = plGunList(plBugun()).hepsi; const f = r.filter(x => L.includes(x.id)); return f; } catch (e) { return r; } }; }
+/* "1. sıradan başla": plan açıkken bugünün ilk okunmamışı */
+function plBasla() { const L = plGunList(plBugun()), sira = L.s.concat(L.a.filter(x => !L.s.includes(x))), ilk = sira.find(id => !plDone(id)) || sira[0]; if (!ilk) return false; plAc(ilk); return true; }
+function plAc(id) { if (tById(id)) { S.mode = "diger"; S.diger = id; } else { S.mode = "serbest"; S.current = id; } save(); go("sayac"); }
+/* haftalık özet: son 7 gün, plan / okunan */
+function plHafta() { const out = []; for (let i = 6; i >= 0; i--) { const t = new Date(); t.setDate(t.getDate() - i); const k = t.getFullYear() + "-" + (t.getMonth() + 1) + "-" + t.getDate(), g = ((t.getDay() + 6) % 7) + 1, pl = plGunList(g).hepsi, done = (S.pLog[k] || []).filter(id => pl.includes(id)).length; out.push({ g, pl: pl.length, done, bugun: i === 0 }); } return out; }
+function plHaftaHTML() { const H = plHafta(), tp = H.reduce((a, x) => a + x.pl, 0), td = H.reduce((a, x) => a + x.done, 0);
+  return '<div class="plhafta"><div class="plhh"><b>Son 7 gün</b><small>' + (tp ? 'Planın %' + Math.round(td / tp * 100) + '\'i okundu · ' + td + ' / ' + tp : 'Plan boş') + '</small></div><div class="plbars">' + H.map(x => '<div class="plbar' + (x.bugun ? ' on' : '') + '"><span><i style="height:' + (x.pl ? Math.round(x.done / x.pl * 100) : 0) + '%"></i></span><small>' + PL_KISA[x.g - 1] + '</small><em>' + (x.pl ? x.done + '/' + x.pl : '–') + '</em></div>').join("") + '</div></div>'; }
+
+/* ---------- Tesbihler sayfası: plan kartı + bugünün planı üstte ---------- */
+function plSatir(id, vakit) { const it = plItem(id); if (!it) return ""; const ok = plDone(id);
+  return '<div class="plrow' + (ok ? ' bitti' : '') + '"><span class="tnum">' + (ok ? '✓' : it.no) + '</span><span class="plad">' + esc(it.ad) + '</span>' + (ok ? '<button class="btn donebtn sm" data-plgeri="' + id + '">✓ Okundu</button>' : '<button class="btn sm" data-plok="' + id + '">✓ Okudum</button>') + '<button class="btn primary sm" data-plac="' + id + '">Aç</button></div>'; }
+function plZikirKart(id) { const z = allZikir().find(x => x.id === id); if (!z) return ""; const c = S.counters[id] || { count: 0, laps: 0 }, t = targetOf(id), ok = plDone(id);
+  return '<div class="tsira' + (ok ? ' bitti' : '') + '"><div class="tsira-h"><span class="tnum">' + (ok ? '✓' : plNo(id)) + '</span><span class="tgrp">' + (z.custom ? 'Kendi zikrim' : 'Temel zikir') + '</span></div><div class="card tcard"><div class="thead"><div><b>' + esc(z.tr) + '</b>' + (z.mn ? '<small>' + esc(z.mn) + '</small>' : '') + '</div><div class="adet"><b>' + fmt(t) + '</b><span>defa</span></div></div>' + (z.ar ? '<div class="arbox"><div class="ar" lang="ar">' + esc(z.ar) + '</div></div>' : '') +
+    '<div class="prog"><i style="width:' + (Math.min(1, c.count / t) * 100).toFixed(1) + '%"></i></div><div class="tfoot"><span class="note">' + fmt(c.count) + ' / ' + fmt(t) + '</span><span class="tbtns">' + (ok ? '<button class="btn donebtn" data-plgeri="' + id + '">✓ Bugün okundu</button>' : '<button class="btn" data-plok="' + id + '">✓ Okudum</button>') + '<button class="btn primary" data-plac="' + id + '">Sayaçta aç</button></span></div></div></div>'; }
+function plKapali() { return '<div class="card plcard"><div class="plch"><div><b>📅 Okuma Planım</b><small>Şu an tüm tesbihler her gün okunuyor. İsterseniz haftalık plan yapın: hangi gün, sabah ve akşam neyin okunacağını seçin.</small></div></div><div class="actions"><button class="btn primary" data-go="plan">Haftalık plan yap</button></div></div>'; }
+{ const _vt25 = viewTesbihler; viewTesbihler = function () { const html = _vt25.apply(this, arguments); try { plSt();
+    if (!plAcik()) return html.replace('<section class="view">', '<section class="view">' + plKapali());
+    const g = plBugun(), L = plGunList(g), all = L.hepsi, dn = all.filter(plDone).length, tpl = document.createElement("template"); tpl.innerHTML = html;
+    const sec = tpl.content.querySelector("section"), gun = sec.querySelector(".gunluk"), list = sec.querySelector(".list");
+    if (gun) { const h = gun.querySelector(".gunluk-h"); if (h) h.innerHTML = '<div><b>Bugünkü planım · ' + PL_GUN[g - 1] + '</b><small>' + dn + ' / ' + all.length + ' tamamlandı</small></div><div class="prog" style="flex:1;max-width:160px"><i style="width:' + (all.length ? dn / all.length * 100 : 0).toFixed(1) + '%"></i></div>';
+      const bas = gun.querySelector("#tesBasla"); if (bas) bas.textContent = "Plana göre başla"; }
+    const vak = '<div class="card plcard"><div class="plch"><div><b>📅 ' + PL_GUN[g - 1] + ' planı</b><small>Okunmayanlar ertesi güne devretmez · plan her hafta tekrar eder</small></div><button class="btn sm" data-go="plan">Planı düzenle</button></div>' +
+      [["s", "🌅 Sabah", L.s], ["a", "🌙 Akşam", L.a]].map(([k, l, ids]) => '<div class="plvak"><div class="plvh"><b>' + l + '</b><small>' + ids.filter(plDone).length + ' / ' + ids.length + '</small></div>' + (ids.length ? ids.map(id => plSatir(id, k)).join("") : '<p class="note">Bu vakit için seçim yok.</p>') + '</div>').join("") + plHaftaHTML() + '</div>';
+    if (gun) gun.insertAdjacentHTML("beforebegin", vak);
+    if (list) { const kids = [...list.children], bugunTes = [], diger = []; kids.forEach((el, i) => { const id = TESBIHLER[i] && TESBIHLER[i].id; (all.includes(id) ? bugunTes : diger).push(el); });
+      list.innerHTML = ""; const zik = all.filter(id => !tById(id)); bugunTes.forEach(el => list.appendChild(el)); list.insertAdjacentHTML("beforeend", zik.map(plZikirKart).join(""));
+      if (diger.length) { const d = document.createElement("details"); d.className = "card pldiger"; d.innerHTML = '<summary><span><b>Bugün planda olmayanlar</b><small> · ' + diger.length + ' tesbih</small></span><span class="chev">' + I.chev + '</span></summary><div class="list"></div>'; const dl = d.querySelector(".list"); diger.forEach(el => dl.appendChild(el)); list.after(d); } }
+    return tpl.innerHTML; } catch (e) { console.warn("plan", e); return html; } }; }
+
+/* ---------- Plan düzenleme ekranı ---------- */
+function viewPlan() { const P = plSt(), g = PLV.gun || plBugun(), L = plGunList(g), K = plKat(); let grp = "";
+  const gunler = '<div class="plgunler" role="group" aria-label="Gün">' + PL_KISA.map((k, i) => { const x = plGunList(i + 1).hepsi.length; return '<button data-plgun="' + (i + 1) + '" aria-pressed="' + (g === i + 1) + '"' + (plBugun() === i + 1 ? ' class="bugun"' : '') + '>' + k + '<small>' + (x || "–") + '</small></button>'; }).join("") + '</div>';
+  const kutu = (k, l, ids) => '<div class="card plsec"><div class="plvh"><b>' + l + '</b><small>' + ids.length + ' seçili</small></div><div class="plchips">' + (ids.length ? ids.map(id => '<button class="chip" data-plsil="' + k + ':' + id + '">' + plNo(id) + '. ' + esc((plItem(id) || {}).ad || id) + ' ×</button>').join("") : '<span class="note">Aşağıdan seçin ya da numara yazın</span>') + '</div>' +
+    '<div class="plnum"><input id="plIn' + k + '" inputmode="numeric" placeholder="Numara yazın: 1, 2, 5-8" aria-label="' + l + ' numaraları"><button class="btn sm" data-plyaz="' + k + '">Uygula</button></div></div>';
+  return '<section class="view plan"><button class="back" data-go="tesbihler">‹ Tesbihlere dön</button>' +
+    '<div class="card"><div class="remrow"><div><b>Haftalık planı kullan</b><small>' + (P.on ? 'Açık · Tesbihler sayfasında bugünün planı gösterilir' : 'Kapalı · tüm tesbihler her gün okunur') + '</small></div><input type="checkbox" class="switch" id="plOn"' + (P.on ? ' checked' : '') + ' aria-label="Haftalık planı kullan"></div></div>' +
+    gunler + '<h2 class="plgt">' + PL_GUN[g - 1] + (plBugun() === g ? ' <small>· bugün</small>' : '') + '</h2>' +
+    kutu("s", "🌅 Sabah", L.s) + kutu("a", "🌙 Akşam", L.a) +
+    '<div class="plaraclar"><button class="btn sm" data-plkop="hepsi">Bu günü tüm günlere kopyala</button><button class="btn sm" data-plkop="haftaici">Hafta içine kopyala</button><button class="btn sm" data-plkop="haftasonu">Hafta sonuna kopyala</button><button class="btn sm danger" data-plkop="temizle">Bu günü temizle</button></div>' +
+    '<div class="card plkat"><div class="plvh"><b>Numaralı liste</b><small>Sabah / Akşam düğmesine dokunarak ekleyip çıkarın</small></div>' + K.map(x => { const h = x.grp !== grp ? '<div class="plgrp">' + x.grp + '</div>' : ""; grp = x.grp;
+      return h + '<div class="plk"><span class="tnum">' + x.no + '</span><span class="plad">' + esc(x.ad) + '</span><button data-plsec="s:' + x.id + '" aria-pressed="' + L.s.includes(x.id) + '">Sabah</button><button data-plsec="a:' + x.id + '" aria-pressed="' + L.a.includes(x.id) + '">Akşam</button></div>'; }).join("") + '</div>' +
+    '<div class="card">' + plHaftaHTML() + '</div><p class="note">Yeni zikir eklemek için Sayaç → zikir listesi → “Kendi zikrinizi ekleyin”. Eklediğiniz zikir bu listede ' + (K.length + 1) + ' numaradan itibaren görünür.</p></section>'; }
+function plParse(t, max) { const out = []; String(t || "").split(/[,;\s]+/).filter(Boolean).forEach(p => { const m = p.match(/^(\d+)(?:-(\d+))?$/); if (!m) return; let a = +m[1], b = m[2] ? +m[2] : a; if (a > b) [a, b] = [b, a]; for (let i = a; i <= b && i <= max; i++) if (i >= 1 && !out.includes(i)) out.push(i); }); return out; }
+function plKeep() { const y = scrollY; render(); scrollTo(0, y); }
+main.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return;
+  if (b.id === "tesBasla" && tab === "tesbihler" && plAcik()) { e.stopImmediatePropagation(); if (!plBasla()) toast("Bugünün planı boş"); return; } }, true);
+main.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; const d = b.dataset;
+  if (d.plok) { plOkudum(d.plok); plKeep(); return; } if (d.plgeri) { plGeri(d.plgeri); plKeep(); return; } if (d.plac) { plAc(d.plac); return; }
+  if (tab !== "plan") return; const P = plSt(), g = PLV.gun || plBugun();
+  if (d.plgun) { PLV.gun = +d.plgun; plKeep(); return; }
+  if (d.plsec) { const [k, id] = d.plsec.split(":"), A = P.d[g][k], i = A.indexOf(id); if (i >= 0) A.splice(i, 1); else A.push(id); if (!P.on && (P.d[g].s.length || P.d[g].a.length)) { P.on = true; toast("Haftalık plan açıldı"); } save(); plKeep(); return; }
+  if (d.plsil) { const [k, id] = d.plsil.split(":"); P.d[g][k] = P.d[g][k].filter(x => x !== id); save(); plKeep(); return; }
+  if (d.plyaz) { const k = d.plyaz, K = plKat(), inp = document.getElementById("plIn" + k), nums = plParse(inp && inp.value, K.length); if (!nums.length) { toast("Numara yazın, ör. 1, 2, 5-8"); return; } const A = P.d[g][k]; nums.forEach(n => { const id = K[n - 1].id; if (!A.includes(id)) A.push(id); }); if (!P.on) P.on = true; save(); toast(nums.length + " zikir eklendi"); plKeep(); return; }
+  if (d.plkop) { const src = JSON.parse(JSON.stringify(P.d[g])); if (d.plkop === "temizle") { P.d[g] = { s: [], a: [] }; toast("Gün temizlendi"); }
+    else { const hedef = d.plkop === "hepsi" ? [1, 2, 3, 4, 5, 6, 7] : d.plkop === "haftaici" ? [1, 2, 3, 4, 5] : [6, 7]; hedef.forEach(h => { if (h !== g) P.d[h] = JSON.parse(JSON.stringify(src)); }); toast(d.plkop === "hepsi" ? "Tüm günlere kopyalandı" : d.plkop === "haftaici" ? "Hafta içine kopyalandı" : "Hafta sonuna kopyalandı"); }
+    save(); plKeep(); return; } });
+main.addEventListener("change", e => { if (e.target.id === "plOn") { plSt().on = e.target.checked; save(); toast(e.target.checked ? "Haftalık plan açık" : "Plan kapalı · tüm tesbihler her gün"); plKeep(); } });
+main.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.id && e.target.id.startsWith("plIn")) { e.preventDefault(); const b = document.querySelector('[data-plyaz="' + e.target.id.slice(4) + '"]'); if (b) b.click(); } });
 
 function render(){
   renderTabs();
@@ -2847,7 +2993,7 @@ function render(){
 function viewHTML(t){
   const prev=tab; tab=t;
   try{
-  const html = ({takvim:viewTakvim, mubarek:viewMubarek, nafile:viewNafile, hatirlatici:viewHatirlatici, kaza:viewKaza, esma:viewEsma, sayac:viewSayac, vakitler:viewVakitler, dualar:viewDualar, hadisler:viewHadisler, rehber:viewRehber, kible:viewKible, tesbihler:viewTesbihler, zikirler:viewZikirler, istatistik:viewIstatistik, kuran:viewKuran}[t])();
+  const html = ({takvim:viewTakvim, mubarek:viewMubarek, nafile:viewNafile, hatirlatici:viewHatirlatici, kaza:viewKaza, esma:viewEsma, sayac:viewSayac, vakitler:viewVakitler, dualar:viewDualar, hadisler:viewHadisler, rehber:viewRehber, kible:viewKible, tesbihler:viewTesbihler, zikirler:viewZikirler, istatistik:viewIstatistik, kuran:viewKuran, plan:viewPlan}[t])();
   if(t==="sayac") return html;
   const z=S.fs||1; return fsBar(z)+'<div class="zoomwrap" style="zoom:'+z+'">'+html+'</div>';
   } finally { tab=prev; }
@@ -2883,7 +3029,7 @@ main.addEventListener("click",e=>{
   if(b.dataset.konu!==undefined && tab==="hadisler"){ hKonu = hKonu===b.dataset.konu ? "" : b.dataset.konu; hFav=false; refreshHadis(); if(!b.classList.contains("chip")) window.scrollTo({top:0,behavior:"smooth"}); return; }
   if(b.dataset.hfav){ hFav=!hFav; hKonu=""; refreshHadis(); return; }
   if(b.id==="hClear"){ hQuery=""; hKonu=""; hFav=false; const q=document.getElementById("hQ"); if(q) q.value=""; refreshHadis(); return; }
-  if(b.dataset.fs){ const z=+(Math.min(FS_MAX,Math.max(FS_MIN,(S.fs||1)+(+b.dataset.fs)*0.1))).toFixed(2); if(z===(S.fs||1)){ toast(z>=FS_MAX?"En büyük boyuttasınız":"En küçük boyuttasınız"); return; } const y=window.scrollY, r=y/Math.max(1,document.body.scrollHeight); S.fs=z; save(); render(); window.scrollTo(0, r*document.body.scrollHeight); return; }
+  if(b.dataset.fs){ const z=fsAdim(S.fs||1,+b.dataset.fs); if(z===(S.fs||1)){ toast(z>=FS_MAX?"En büyük boyuttasınız":"En küçük boyuttasınız"); return; } const y=window.scrollY, r=y/Math.max(1,document.body.scrollHeight); S.fs=z; save(); render(); window.scrollTo(0, r*document.body.scrollHeight); return; }
   if(b.dataset.tk!==undefined){ takvimOff = b.dataset.tk==="0" ? 0 : takvimOff+(+b.dataset.tk); render(); return; }
   if(b.dataset.yuz){ takvimYuz=b.dataset.yuz; render(); return; }
   if(b.id==="izinIste"){ izinIste(); return; }
