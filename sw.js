@@ -1,5 +1,5 @@
 // Zikirmatik service worker: uygulamayı internetsiz de açılır yapar.
-const CACHE = "zikirmatik-v.19";
+const CACHE = "zikirmatik-v.20";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
@@ -7,13 +7,15 @@ self.addEventListener("install", e => {
 });
 
 self.addEventListener("activate", e => {
-  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE && !k.startsWith("kuran-")).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
 
 self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
+  // Kur'an-ı Kerîm paketi: uygulama kendisi indirip ayrı kayıtta saklar (güncellemede silinmez).
+  if (url.pathname.includes("/kuran/")) return;
   // Sayfanın kendisi: önce internetten güncelini dene, olmazsa kayıtlı kopyayı aç.
   if (req.mode === "navigate") {
     e.respondWith(fetch(req).then(r => { const c = r.clone(); caches.open(CACHE).then(x => x.put("./index.html", c)); return r; }).catch(() => caches.match("./index.html")));

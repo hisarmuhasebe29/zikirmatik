@@ -570,6 +570,84 @@ nav.tabs button[aria-current="page"] svg{transform:translateY(-1px) scale(1.12)}
 .greet{font-size:13.5px;color:var(--band-muted)}
 .greet b{color:var(--band-fg);font-weight:600}
 @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+/* v.20 Kur'an-ı Kerîm */
+.seg.s4{grid-template-columns:repeat(4,1fr)}
+.seg.s4 button{font-size:12.5px;padding:8px 2px}
+.seg.duailm button{font-size:14.5px;padding:10px 6px}
+.kuran .khero{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0 2px}
+.kuran .klogo{font-family:var(--f-ar);font-weight:700;font-size:54px;line-height:1.25;color:var(--ink);text-shadow:0 2px 0 var(--cobalt-soft)}
+.kuran .ksub{font-weight:700;font-size:15px;color:var(--muted);letter-spacing:.3px}
+.kuran .k3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.kuran .kbig{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 6px;font:inherit;font-weight:700;font-size:15px;color:var(--ink);cursor:pointer}
+.kuran .kbig svg{color:var(--cobalt)}
+.kuran .klist{padding:0;overflow:hidden}
+.kuran .krow{display:flex;align-items:center;gap:12px;width:100%;border:0;background:transparent;padding:14px 16px;font:inherit;color:var(--ink);text-align:left;cursor:pointer}
+.kuran .klist .krow+.krow{border-top:1px solid var(--line)}
+.kuran .card.krow{border:1px solid var(--line);background:var(--surface)}
+.kuran .krow>svg:first-child{color:var(--cobalt);flex:none}
+.kuran .kt{flex:1;display:flex;flex-direction:column;gap:2px;font-weight:600;font-size:15px;min-width:0}
+.kuran .kt small{font-weight:500;font-size:12.5px;color:var(--muted)}
+.kuran .kt small b{color:var(--ink)}
+.kuran .kic{display:grid;place-items:center;flex:none}.kuran .kred{color:var(--coral)}.kuran .kor{color:#D98A1E}
+.kuran .kpn{display:flex;flex-direction:column;align-items:flex-end;line-height:1.1;flex:none;color:var(--muted)}
+.kuran .kpn b{font-size:16px;color:var(--cobalt)}.kuran .kpn small{font-family:var(--f-ar);font-size:13px}
+.kuran .krow>svg:last-child,.kuran .kmain>svg:last-child{color:var(--muted);flex:none}
+.kuran .khd{margin:6px 0 0;font-size:16px;color:var(--coral)}
+.kuran .kchips{display:flex;flex-wrap:wrap;gap:8px}
+.kuran .ktop{display:grid;grid-template-columns:44px 1fr 44px;align-items:center}
+.kuran .ktop h2{margin:0;text-align:center;font-size:18px}
+.kuran .kback{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.kuran .ksure{padding:0;overflow:hidden}
+.kuran .kmain{display:flex;align-items:center;gap:10px;width:100%;border:0;background:transparent;padding:12px 14px;font:inherit;color:var(--ink);text-align:left;cursor:pointer}
+.kuran .kno{min-width:28px;color:var(--muted);font-weight:600}
+.kuran .kar{font-family:var(--f-ar);font-size:18px;color:var(--muted);flex:none}
+.kuran .kcz{display:flex;flex-direction:column;align-items:center;min-width:44px;color:#9A7B4F;line-height:1}
+.kuran .kcz b{font-size:24px}.kuran .kcz small{font-size:12px;margin-top:2px}
+.kuran .koz{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 12px 52px;align-items:center}
+.kuran .koz button{border:1px solid var(--line);background:var(--surface-2);border-radius:999px;padding:4px 10px;font:inherit;font-size:12.5px;color:var(--ink);cursor:pointer}
+.kuran .koz .ksj{color:var(--coral)}
+.kuran .kgit{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.kuran .kgit input{flex:1;min-width:90px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:16px}
+.kuran .kjz{padding:0}.kuran .kjz summary{list-style:none;display:flex;justify-content:space-between;align-items:center;padding:13px 16px;cursor:pointer}
+.kuran .kjz small{color:var(--muted);font-weight:500}
+.kuran .kpg{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px;padding:0 14px 14px}
+.kuran .kpg button{border:1px solid var(--line);background:var(--surface-2);border-radius:10px;padding:9px 0;font:inherit;font-weight:600;color:var(--ink);cursor:pointer}
+.kuran .kmus{display:flex;flex-direction:column;gap:0;padding:6px 16px}
+.kuran .kay{padding:14px 0;border-top:1px solid var(--line);scroll-margin:90px}
+.kuran .kay:first-child,.kuran .kbes+.kay,.kuran .kbas+.kay{border-top:0}
+.kuran .kay.hl{background:var(--cobalt-soft);border-radius:10px;transition:background 1s}
+.kuran .kart{font-family:var(--f-ar);font-size:calc(26px*var(--ar-scale,1));line-height:2.1;text-align:right;color:var(--ink)}
+.kuran .kayn{font-size:.78em;color:var(--cobalt);white-space:nowrap}
+.kuran .ksecm{color:var(--coral)}
+.kuran .kok{margin:6px 0 0;font-style:italic;color:var(--turq);line-height:1.55}
+.kuran .kml{margin:6px 0 0;line-height:1.6}
+.kuran .kml b{color:var(--cobalt)}
+.kuran .kfn{margin-top:6px;font-size:13px;color:var(--muted)}.kuran .kfn summary{cursor:pointer;font-weight:600;color:var(--cobalt)}
+.kuran .kact{display:flex;justify-content:flex-end;align-items:center;gap:6px;margin-top:6px}
+.kuran .kact button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--muted);display:grid;place-items:center;cursor:pointer}
+.kuran .kact button[aria-pressed="true"]{color:var(--coral);border-color:var(--coral)}
+.kuran .ksecl{margin-right:auto;font-size:12.5px;font-weight:700;color:var(--coral)}
+.kuran .kbas{display:flex;flex-direction:column;align-items:center;gap:2px;padding:16px 0 6px;border-top:1px solid var(--line);margin-top:4px}
+.kuran .kmus>.kbas:first-child{border-top:0;margin-top:0}
+.kuran .kbn{font-family:var(--f-ar);font-size:26px;color:var(--cobalt)}
+.kuran .kbas small{color:var(--muted)}
+.kuran .kbes{text-align:center;font-family:var(--f-ar);font-size:26px;padding:6px 0 4px}
+.kuran .knav{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.kuran .knav .btn{display:flex;align-items:center;gap:4px}
+.kuran .knav .btn[disabled]{opacity:.4}
+.kuran .knavm{display:flex;flex-direction:column;align-items:center;font-size:12px;color:var(--muted)}
+.kuran .knavm .kpn{align-items:center}
+.kuran .khb{align-self:center}
+.kuran .kdl{display:flex;flex-direction:column;gap:10px;border-color:var(--cobalt)}
+.kuran .kdlh{display:flex;align-items:center;gap:8px;font-size:17px;color:var(--cobalt)}
+.kuran .kbar{height:10px;border-radius:999px;background:var(--surface-2);overflow:hidden;border:1px solid var(--line)}
+.kuran .kbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cobalt),var(--turq));transition:width .25s}
+.kuran .kdlr{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.kuran .kdl .btn{display:flex;align-items:center;justify-content:center;gap:6px}
+.kuran .kayrr{padding:0}.kuran .kmainr{flex:1;display:flex;align-items:center;gap:12px;border:0;background:transparent;padding:14px 16px;font:inherit;color:var(--ink);text-align:left;cursor:pointer}
+.kuran .kmainr svg{color:var(--coral);flex:none}
+.kuran .kx{border:0;background:transparent;font-size:24px;color:var(--muted);padding:0 16px;cursor:pointer}
+.kuran .khatn{margin:0}
 </style>
 </head>
 <body>
@@ -957,8 +1035,8 @@ const I = {
   stop:'<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',
   chev:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>'
 };
-const TABS = [["sayac","Sayaç"],["vakitler","Namaz Vakitleri"],["dualar","Dualar ve Sureler"],["hadisler","Hadis-i Şerifler"],["rehber","İlmihal"],["tesbihler","Tesbihler"]];
-const VIEWS = ["sayac","vakitler","dualar","hadisler","rehber","kible","esma","tesbihler","zikirler","istatistik","takvim","mubarek","nafile","hatirlatici","kaza"];
+const TABS = [["sayac","Sayaç"],["vakitler","Namaz Vakitleri"],["dualar","Dualar ve İlmihal"],["hadisler","Hadis-i Şerifler"],["kuran","Kur'an-ı Kerîm"],["tesbihler","Tesbihler"]]; /* v.20: Dualar+İlmihal tek sekme, Kur'an-ı Kerîm eklendi */
+const VIEWS = ["sayac","vakitler","dualar","hadisler","rehber","kuran","kible","esma","tesbihler","zikirler","istatistik","takvim","mubarek","nafile","hatirlatici","kaza"];
 let tab = (location.hash||"").replace("#","");
 if(!VIEWS.includes(tab)) tab = "sayac";
 const MENU_TABS=["istatistik","takvim","mubarek","nafile","hatirlatici","kaza"];
@@ -967,7 +1045,7 @@ function updateQuick(){ const a=document.getElementById("qSes"), b=document.getE
   if(b){ const on=!!S.settings.vib; b.setAttribute("aria-pressed",on); b.setAttribute("aria-label",on?"Titreşimi kapat":"Titreşimi aç"); } }
 function markHead(){ updateQuick(); [["openKible",["kible"]],["openEsma",["esma"]],["openMenu",MENU_TABS]].forEach(([id,t])=>{ const b=document.getElementById(id); if(b) b.setAttribute("aria-current", t.includes(tab)?"page":"false"); }); }
 function renderTabs(){ markHead();
-  const active = tab==="zikirler" ? "sayac" : tab, host=document.getElementById("tabs");
+  const active = tab==="zikirler" ? "sayac" : tab==="rehber" ? "dualar" : tab, host=document.getElementById("tabs");
   if(!host.querySelector(".tabpill")) host.innerHTML = '<i class="tabpill" aria-hidden="true"></i>'+TABS.map(([k,l])=>'<button data-tab="'+k+'">'+I[k]+'<span>'+l+'</span></button>').join("");
   host.querySelectorAll("[data-tab]").forEach(b=>{ if(b.dataset.tab===active) b.setAttribute("aria-current","page"); else b.removeAttribute("aria-current"); });
   tabPillAt(TABS.findIndex(x=>x[0]===active), true);
@@ -985,7 +1063,7 @@ function go(t){ if(typeof stopPlay==="function" && t!=="dualar") stopPlay(); tab
    Sayfa parmağı birebir takip eder, yandaki sekme yanından kayarak gelir. */
 /* Yandaki sekmeler boşta önceden hazırlanır; böylece kaydırma başladığında takılma olmaz. */
 let nbPeeks={}, nbTimer=0, swiping=false;
-function nbIdx(){ const a=tab==="zikirler"?"sayac":tab; return TABS.findIndex(x=>x[0]===a); }
+function nbIdx(){ const a=tab==="zikirler"?"sayac":tab==="rehber"?"dualar":tab; return TABS.findIndex(x=>x[0]===a); }
 function dropPeeks(){ Object.values(nbPeeks).forEach(el=>el.remove()); nbPeeks={}; }
 function scheduleNeighbors(){ if(swiping) return; clearTimeout(nbTimer); dropPeeks(); if(!("ontouchstart" in window)) return;
   nbTimer=setTimeout(()=>{ if(swiping) return; const i=nbIdx(); if(i<0) return; const host=document.querySelector(".app");
@@ -1109,7 +1187,7 @@ function hicri(date,tz){
   try{ const p=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{timeZone:tz,day:"numeric",month:"numeric",year:"numeric"}).formatToParts(date); const g=t=>parseInt(p.find(x=>x.type===t).value,10);
     const y=g("year"), m=g("month"), d=g("day"); if(!(m>=1&&m<=12)) return ""; return d+" "+HICRI_AY[m-1]+" "+y; }catch(e){ return ""; }
 }
-const APP_VER="v.19";
+const APP_VER="v.20";
 const RENKLER=[["mavi","İznik mavisi","#1E52AE","#0F3478"],["yesil","Ravza yeşili","#147A5C","#0A4936"],["turkuaz","Çini turkuazı","#0C8590","#064D55"],["bordo","Osmanlı bordosu","#8C2236","#56111F"],["gece","Gece ve altın","#1C2B50","#E2BC5E"],["mor","Lavanta","#5A45A6","#34266B"],["safir","Safir","#2C3794","#161D5C"],["zeytin","Zeytin dalı","#5E6E2A","#384216"],["kahve","Türk kahvesi","#6B4027","#3F2414"],["gul","Gül kurusu","#A85A72","#6E3044"],["safak","Şafak","#C0601F","#7C3210"],["antrasit","Antrasit","#363B43","#1C1F24"],["gumus","Gümüş","#C4CAD3","#5B6573"],["siyahbeyaz","Siyah beyaz","#111111","#FFFFFF"]];
 function applyTheme(){
   const r=document.documentElement;
@@ -1396,7 +1474,7 @@ function duaCard(d, open){
 function viewDualar(){
   const list = DUALAR.filter(d=>d.g===S.duaGrup);
   const firstOpen = S.duaGrup!=="sureler";
-  return '<section class="view">'+
+  return '<section class="view">'+duaIlmSeg()+
     '<div class="duagrid" role="group" aria-label="Dua grubu">'+DUA_GRUP.map(([k,l])=>'<button class="chip" data-grup="'+k+'" aria-pressed="'+(S.duaGrup===k)+'">'+l+'</button>').join("")+'</div>'+
     '<div class="toolbar"><span class="note">'+list.length+(S.duaGrup==="sureler"?' sure':' dua')+' · Arapça, okunuş ve Türkçe anlam</span></div>'+
     '<div class="list">'+list.map((d,i)=>duaCard(d, openDua ? d.id===openDua : (firstOpen && i===0 && !openSet.size))).join("")+'</div></section>';
@@ -2126,7 +2204,7 @@ function viewRehber(){
   if(!list.length) res = '<div class="card empty">“'+esc(ilmQ.trim())+'” ile ilgili konu bulunamadı. Başka bir kelime deneyin: abdest, oruç, zekât, kurban…</div>';
   else if(!kat && !q) res = ILM_KAT.map(([k,l])=>'<div class="tsec"><h2>'+l+' <small>'+count(k)+' konu</small></h2><div class="list">'+ILMIHAL.filter(a=>a.k===k).map(ilmCard).join("")+'</div></div>').join("");
   else res = '<div class="list">'+list.map(ilmCard).join("")+'</div>';
-  return '<section class="view">'+
+  return '<section class="view">'+duaIlmSeg()+
     '<div class="hsearch"><span class="hsi">'+I.search+'</span><input id="ilmQ" type="search" autocomplete="off" placeholder="İlmihalde ara: abdest, kaza, nisap…" value="'+esc(ilmQ)+'" aria-label="İlmihalde ara"></div>'+
     '<div class="katgrid" role="group" aria-label="Bölümler">'+
       '<button class="kat" data-kat="" aria-pressed="'+(!kat)+'">'+katIcon("M4 6h16M4 12h16M4 18h16")+'<b>Tümü</b><small>'+ILMIHAL.length+' konu</small></button>'+
@@ -2375,6 +2453,168 @@ function fsBar(z){
     '<b>%'+Math.round(z*100)+'</b>'+
     '<button data-fs="1" aria-label="Yazıyı büyüt"'+(z>=FS_MAX?' aria-disabled="true"':'')+'>A+</button></div>';
 }
+/* ================= KUR'AN-I KERÎM (v.20) =================
+   Sureler · Cüzler · Sayfalar · Ayraçlar · Günlük Hatim · Son okuma · Hızlı erişim.
+   Metin paketi (Arapça + okunuş + meal, ~1 MB) ilk açılışta bir kez indirilir,
+   telefonda saklanır; sonra internetsiz açılır, bir daha sormaz.
+   Arapça: Tanzil.net (Uthmânî) · Meal: Ruvvâd Tercüme Merkezi (QuranEnc.com) ·
+   Okunuş: Kemenag transliterasyonundan Türkçe harflere uyarlandı · Sayfa/cüz: Medine Mushafı (604 sayfa). */
+const KMETA = {"s":[["Fâtiha","الفاتحة",1,7,1],["Bakara","البقرة",2,286,2],["Âl-i İmrân","آل عمران",2,200,50],["Nisâ","النساء",2,176,77],["Mâide","المائدة",2,120,106],["En'âm","الأنعام",1,165,128],["A'râf","الأعراف",1,206,151],["Enfâl","الأنفال",2,75,177],["Tevbe","التوبة",2,129,187],["Yûnus","يونس",1,109,208],["Hûd","هود",1,123,221],["Yûsuf","يوسف",1,111,235],["Ra'd","الرعد",2,43,249],["İbrâhîm","ابراهيم",1,52,255],["Hicr","الحجر",1,99,262],["Nahl","النحل",1,128,267],["İsrâ","الإسراء",1,111,282],["Kehf","الكهف",1,110,293],["Meryem","مريم",1,98,305],["Tâhâ","طه",1,135,312],["Enbiyâ","الأنبياء",1,112,322],["Hac","الحج",2,78,332],["Mü'minûn","المؤمنون",1,118,342],["Nûr","النور",2,64,350],["Furkân","الفرقان",1,77,359],["Şuarâ","الشعراء",1,227,367],["Neml","النمل",1,93,377],["Kasas","القصص",1,88,385],["Ankebût","العنكبوت",1,69,396],["Rûm","الروم",1,60,404],["Lokmân","لقمان",1,34,411],["Secde","السجدة",1,30,415],["Ahzâb","الأحزاب",2,73,418],["Sebe'","سبإ",1,54,428],["Fâtır","فاطر",1,45,434],["Yâsîn","يس",1,83,440],["Sâffât","الصافات",1,182,446],["Sâd","ص",1,88,453],["Zümer","الزمر",1,75,458],["Mü'min","غافر",1,85,467],["Fussılet","فصلت",1,54,477],["Şûrâ","الشورى",1,53,483],["Zuhruf","الزخرف",1,89,489],["Duhân","الدخان",1,59,496],["Câsiye","الجاثية",1,37,499],["Ahkâf","الأحقاف",1,35,502],["Muhammed","محمد",2,38,507],["Fetih","الفتح",2,29,511],["Hucurât","الحجرات",2,18,515],["Kâf","ق",1,45,518],["Zâriyât","الذاريات",1,60,520],["Tûr","الطور",1,49,523],["Necm","النجم",1,62,526],["Kamer","القمر",1,55,528],["Rahmân","الرحمن",2,78,531],["Vâkıa","الواقعة",1,96,534],["Hadîd","الحديد",2,29,537],["Mücâdele","المجادلة",2,22,542],["Haşr","الحشر",2,24,545],["Mümtehine","الممتحنة",2,13,549],["Saff","الصف",2,14,551],["Cuma","الجمعة",2,11,553],["Münâfikûn","المنافقون",2,11,554],["Tegâbün","التغابن",2,18,556],["Talâk","الطلاق",2,12,558],["Tahrîm","التحريم",2,12,560],["Mülk","الملك",1,30,562],["Kalem","القلم",1,52,564],["Hâkka","الحاقة",1,52,566],["Meâric","المعارج",1,44,568],["Nûh","نوح",1,28,570],["Cin","الجن",1,28,572],["Müzzemmil","المزمل",1,20,574],["Müddessir","المدثر",1,56,575],["Kıyâme","القيامة",1,40,577],["İnsân","الانسان",2,31,578],["Mürselât","المرسلات",1,50,580],["Nebe'","النبإ",1,40,582],["Nâziât","النازعات",1,46,583],["Abese","عبس",1,42,585],["Tekvîr","التكوير",1,29,586],["İnfitâr","الإنفطار",1,19,587],["Mutaffifîn","المطففين",1,36,587],["İnşikâk","الإنشقاق",1,25,589],["Bürûc","البروج",1,22,590],["Târık","الطارق",1,17,591],["A'lâ","الأعلى",1,19,591],["Gâşiye","الغاشية",1,26,592],["Fecr","الفجر",1,30,593],["Beled","البلد",1,20,594],["Şems","الشمس",1,15,595],["Leyl","الليل",1,21,595],["Duhâ","الضحى",1,11,596],["İnşirâh","الشرح",1,8,596],["Tîn","التين",1,8,597],["Alak","العلق",1,19,597],["Kadir","القدر",1,5,598],["Beyyine","البينة",2,8,598],["Zilzâl","الزلزلة",2,8,599],["Âdiyât","العاديات",1,11,599],["Kâria","القارعة",1,11,600],["Tekâsür","التكاثر",1,8,600],["Asr","العصر",1,3,601],["Hümeze","الهمزة",1,9,601],["Fîl","الفيل",1,5,601],["Kureyş","قريش",1,4,602],["Mâûn","الماعون",1,7,602],["Kevser","الكوثر",1,3,602],["Kâfirûn","الكافرون",1,6,603],["Nasr","النصر",2,3,603],["Tebbet","المسد",1,5,603],["İhlâs","الإخلاص",1,4,604],["Felak","الفلق",1,5,604],["Nâs","الناس",1,6,604]],"j":[[1,1],[2,142],[2,253],[3,93],[4,24],[4,148],[5,82],[6,111],[7,88],[8,41],[9,93],[11,6],[12,53],[15,1],[17,1],[18,75],[21,1],[23,1],[25,21],[27,56],[29,46],[33,31],[36,28],[39,32],[41,47],[46,1],[51,31],[58,1],[67,1],[78,1]],"p":[[1,1],[2,1],[2,6],[2,17],[2,25],[2,30],[2,38],[2,49],[2,58],[2,62],[2,70],[2,77],[2,84],[2,89],[2,94],[2,102],[2,106],[2,113],[2,120],[2,127],[2,135],[2,142],[2,146],[2,154],[2,164],[2,170],[2,177],[2,182],[2,187],[2,191],[2,197],[2,203],[2,211],[2,216],[2,220],[2,225],[2,231],[2,234],[2,238],[2,246],[2,249],[2,253],[2,257],[2,260],[2,265],[2,270],[2,275],[2,282],[2,283],[3,1],[3,10],[3,16],[3,23],[3,30],[3,38],[3,46],[3,53],[3,62],[3,71],[3,78],[3,84],[3,92],[3,101],[3,109],[3,116],[3,122],[3,133],[3,141],[3,149],[3,154],[3,158],[3,166],[3,174],[3,181],[3,187],[3,195],[4,1],[4,7],[4,12],[4,15],[4,20],[4,24],[4,27],[4,34],[4,38],[4,45],[4,52],[4,60],[4,66],[4,75],[4,80],[4,87],[4,92],[4,95],[4,102],[4,106],[4,114],[4,122],[4,128],[4,135],[4,141],[4,148],[4,155],[4,163],[4,171],[4,176],[5,3],[5,6],[5,10],[5,14],[5,18],[5,24],[5,32],[5,37],[5,42],[5,46],[5,51],[5,58],[5,65],[5,71],[5,77],[5,83],[5,90],[5,96],[5,104],[5,109],[5,114],[6,1],[6,9],[6,19],[6,28],[6,36],[6,45],[6,53],[6,60],[6,69],[6,74],[6,82],[6,91],[6,95],[6,102],[6,111],[6,119],[6,125],[6,132],[6,138],[6,143],[6,147],[6,152],[6,158],[7,1],[7,12],[7,23],[7,31],[7,38],[7,44],[7,52],[7,58],[7,68],[7,74],[7,82],[7,88],[7,96],[7,105],[7,121],[7,131],[7,138],[7,144],[7,150],[7,156],[7,160],[7,164],[7,171],[7,179],[7,188],[7,196],[8,1],[8,9],[8,17],[8,26],[8,34],[8,41],[8,46],[8,53],[8,62],[8,70],[9,1],[9,7],[9,14],[9,21],[9,27],[9,32],[9,37],[9,41],[9,48],[9,55],[9,62],[9,69],[9,73],[9,80],[9,87],[9,94],[9,100],[9,107],[9,112],[9,118],[9,123],[10,1],[10,7],[10,15],[10,21],[10,26],[10,34],[10,43],[10,54],[10,62],[10,71],[10,79],[10,89],[10,98],[10,107],[11,6],[11,13],[11,20],[11,29],[11,38],[11,46],[11,54],[11,63],[11,72],[11,82],[11,89],[11,98],[11,109],[11,118],[12,5],[12,15],[12,23],[12,31],[12,38],[12,44],[12,53],[12,64],[12,70],[12,79],[12,87],[12,96],[12,104],[13,1],[13,6],[13,14],[13,19],[13,29],[13,35],[13,43],[14,6],[14,11],[14,19],[14,25],[14,34],[14,43],[15,1],[15,16],[15,32],[15,52],[15,71],[15,91],[16,7],[16,15],[16,27],[16,35],[16,43],[16,55],[16,65],[16,73],[16,80],[16,88],[16,94],[16,103],[16,111],[16,119],[17,1],[17,8],[17,18],[17,28],[17,39],[17,50],[17,59],[17,67],[17,76],[17,87],[17,97],[17,105],[18,5],[18,16],[18,21],[18,28],[18,35],[18,46],[18,54],[18,62],[18,75],[18,84],[18,98],[19,1],[19,12],[19,26],[19,39],[19,52],[19,65],[19,77],[19,96],[20,13],[20,38],[20,52],[20,65],[20,77],[20,88],[20,99],[20,114],[20,126],[21,1],[21,11],[21,25],[21,36],[21,45],[21,58],[21,73],[21,82],[21,91],[21,102],[22,1],[22,6],[22,16],[22,24],[22,31],[22,39],[22,47],[22,56],[22,65],[22,73],[23,1],[23,18],[23,28],[23,43],[23,60],[23,75],[23,90],[23,105],[24,1],[24,11],[24,21],[24,28],[24,32],[24,37],[24,44],[24,54],[24,59],[24,62],[25,3],[25,12],[25,21],[25,33],[25,44],[25,56],[25,68],[26,1],[26,20],[26,40],[26,61],[26,84],[26,112],[26,137],[26,160],[26,184],[26,207],[27,1],[27,14],[27,23],[27,36],[27,45],[27,56],[27,64],[27,77],[27,89],[28,6],[28,14],[28,22],[28,29],[28,36],[28,44],[28,51],[28,60],[28,71],[28,78],[28,85],[29,7],[29,15],[29,24],[29,31],[29,39],[29,46],[29,53],[29,64],[30,6],[30,16],[30,25],[30,33],[30,42],[30,51],[31,1],[31,12],[31,20],[31,29],[32,1],[32,12],[32,21],[33,1],[33,7],[33,16],[33,23],[33,31],[33,36],[33,44],[33,51],[33,55],[33,63],[34,1],[34,8],[34,15],[34,23],[34,32],[34,40],[34,49],[35,4],[35,12],[35,19],[35,31],[35,39],[35,45],[36,13],[36,28],[36,41],[36,55],[36,71],[37,1],[37,25],[37,52],[37,77],[37,103],[37,127],[37,154],[38,1],[38,17],[38,27],[38,43],[38,62],[38,84],[39,6],[39,11],[39,22],[39,32],[39,41],[39,48],[39,57],[39,68],[39,75],[40,8],[40,17],[40,26],[40,34],[40,41],[40,50],[40,59],[40,67],[40,78],[41,1],[41,12],[41,21],[41,30],[41,39],[41,47],[42,1],[42,11],[42,16],[42,23],[42,32],[42,45],[42,52],[43,11],[43,23],[43,34],[43,48],[43,61],[43,74],[44,1],[44,19],[44,40],[45,1],[45,14],[45,23],[45,33],[46,6],[46,15],[46,21],[46,29],[47,1],[47,12],[47,20],[47,30],[48,1],[48,10],[48,16],[48,24],[48,29],[49,5],[49,12],[50,1],[50,16],[50,36],[51,7],[51,31],[51,52],[52,15],[52,32],[53,1],[53,27],[53,45],[54,7],[54,28],[54,50],[55,17],[55,41],[55,68],[56,17],[56,51],[56,77],[57,4],[57,12],[57,19],[57,25],[58,1],[58,7],[58,12],[58,22],[59,4],[59,10],[59,17],[60,1],[60,6],[60,12],[61,6],[62,1],[62,9],[63,5],[64,1],[64,10],[65,1],[65,6],[66,1],[66,8],[67,1],[67,13],[67,27],[68,16],[68,43],[69,9],[69,35],[70,11],[70,40],[71,11],[72,1],[72,14],[73,1],[73,20],[74,18],[74,48],[75,20],[76,6],[76,26],[77,20],[78,1],[78,31],[79,16],[80,1],[81,1],[82,1],[83,7],[83,35],[85,1],[86,1],[87,16],[89,1],[89,24],[91,1],[92,15],[95,1],[97,1],[98,8],[100,10],[103,1],[106,1],[109,1],[112,1]],"sj":[[7,206],[13,15],[16,50],[17,109],[19,58],[22,18],[22,77],[25,60],[27,26],[32,15],[38,24],[41,38],[53,62],[84,21],[96,19]],"parts":[["kuran/k1.json",358897,113725],["kuran/k2.json",482160,152367],["kuran/k3.json",434563,139993],["kuran/k4.json",454164,151435],["kuran/k5.json",485587,158227],["kuran/k6.json",480616,154213],["kuran/k7.json",229588,78409]],"pm":[1,1,1,2,2,2,2,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7],"ver":"k1"};
+const KCACHE = "kuran-" + KMETA.ver;
+const KU = { v: "home", s: 1, p: 1, a: 0, q: "", hat: false, dl: null, from: "home" };
+const KD = { parts: {}, busy: {} };
+const AR_DIG = "٠١٢٣٤٥٦٧٨٩";
+const toAr = n => String(n).replace(/\d/g, d => AR_DIG[d]);
+/* âyet sırası ↔ sayfa / cüz */
+const KCUM = (() => { const c = [0]; KMETA.s.forEach(x => c.push(c[c.length - 1] + x[3])); return c; })();
+const kIdx = (s, a) => KCUM[s - 1] + a - 1;
+const KPI = KMETA.p.map(([s, a]) => kIdx(s, a)), KJI = KMETA.j.map(([s, a]) => kIdx(s, a));
+function kBin(arr, x) { let lo = 0, hi = arr.length - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (arr[m] <= x) lo = m; else hi = m - 1; } return lo; }
+const kPage = (s, a) => kBin(KPI, kIdx(s, a)) + 1;
+const kJuz = (s, a) => kBin(KJI, kIdx(s, a)) + 1;
+const kJuzOfPage = p => { const [s, a] = KMETA.p[p - 1]; return kJuz(s, a); };
+const kRef = i => { let s = kBin(KCUM, i) + 1; if (s > 114) s = 114; return [s, i - KCUM[s - 1] + 1]; };
+const kSec = (s, a) => KMETA.sj.some(x => x[0] === s && x[1] === a);
+const kName = s => KMETA.s[s - 1][0];
+const KHIZ = [[36, "Yâsîn-i Şerîf"], [48, "Fetih"], [55, "Rahmân"], [56, "Vâkıa"], [67, "Mülk"], [78, "Nebe'"]];
+const KOZEL = { 2: [["Âyetü'l-Kürsî", 255, 255], ["Âmene'r-rasûlü", 285, 286]], 59: [["Hüvallâhüllezî", 22, 24]] };
+const KGOR = [["ar", "Arapça"], ["arml", "Ar. + Meal"], ["ml", "Meal"], ["hepsi", "Tümü"]];
+const KICO = {
+  sure: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" width="22" height="22"><path d="M12 3l2.6 2.4 3.5-.3.3 3.5L21 12l-2.6 2.4-.3 3.5-3.5-.3L12 21l-2.6-2.4-3.5.3-.3-3.5L3 12l2.6-2.6.3-3.5 3.5.3z"/></svg>',
+  cuz: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" width="22" height="22"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6M9 11h6M9 15h4"/></svg>',
+  sayfa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M14 4l6 6-6 6"/><path d="M20 10H10a6 6 0 0 0-6 6v4"/></svg>',
+  ayr: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" width="18" height="18"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
+  ayrOn: '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" width="18" height="18"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
+  pin: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M15 3l6 6-3 1-4 4 .5 4.5L12 21l-3.5-3.5L4 22l-.5-.5L8 17l-3.5-3.5L7 11l4.5.5 4-4z"/></svg>',
+  saat: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" width="18" height="18"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>',
+  kopya: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" width="18" height="18"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
+  geri: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M15 5l-7 7 7 7"/></svg>',
+  ileri: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M9 5l7 7-7 7"/></svg>',
+  indir: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>'
+};
+I.kuran = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 6.5C6 5.5 9 5.6 12 7.6c3-2 6-2.1 8.5-1.1v7.2c-2.5-1-5.5-.9-8.5 1.1-3-2-6-2.1-8.5-1.1z"/><path d="M12 7.6v7.2"/><path d="M6.5 21l11-5.2M17.5 21L6.5 15.8"/></svg>';
+function kSt() { if (!S.kAyr) S.kAyr = []; if (!S.kHat) S.kHat = { p: 1, gun: {}, bitti: 0 }; if (!S.kGor) S.kGor = "arml"; return S; }
+function kHazir() { return S.kDL === KMETA.ver; }
+function kGun() { const d = new Date(); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
+function kOnce(t) { if (!t) return ""; const m = Math.round((Date.now() - t) / 60000); if (m < 1) return "Az önce"; if (m < 60) return m + " dakika önce"; const h = Math.round(m / 60); if (h < 24) return h + " saat önce"; const g = Math.round(h / 24); return g + " gün önce"; }
+function kSayfaNo(p) { return '<span class="kpn"><b>' + p + '</b><small lang="ar">' + toAr(p) + '</small></span>'; }
+
+/* ---------- veri: parça yükle (önce telefondaki kayıttan) ---------- */
+async function kPart(i) { if (KD.parts[i]) return KD.parts[i]; if (KD.busy[i]) return KD.busy[i];
+  const url = KMETA.parts[i - 1][0];
+  KD.busy[i] = (async () => { let r = null; try { if (window.caches) { const c = await caches.open(KCACHE); r = await c.match(url); } } catch (e) { }
+    if (!r) { r = await fetch(url, { cache: "no-store" }); if (!r.ok) throw new Error("indirilemedi"); try { if (window.caches) { const c = await caches.open(KCACHE); await c.put(url, r.clone()); } } catch (e) { } }
+    const j = await r.json(); KD.parts[i] = j; delete KD.busy[i]; return j; })();
+  try { return await KD.busy[i]; } catch (e) { delete KD.busy[i]; throw e; } }
+function kSure(s) { const p = KD.parts[KMETA.pm[s - 1]]; return p ? p[String(s)] : null; }
+function kNeed(list) { const need = [...new Set(list.map(s => KMETA.pm[s - 1]))].filter(i => !KD.parts[i]); if (!need.length) return true;
+  Promise.all(need.map(kPart)).then(() => { if (tab === "kuran") { kRender(); if (KU.v === "oku") kAfter(); } }).catch(() => { KU.err = "Kur'an verisi açılamadı. İnternet bağlantınızı kontrol edip tekrar deneyin."; if (tab === "kuran") kRender(); }); return false; }
+
+/* ---------- tek seferlik indirme (kaldığı yerden devam eder) ---------- */
+async function kIndir() { if (KU.dl) return; const P = KMETA.parts, tot = P.reduce((a, x) => a + x[1], 0); KU.dl = { got: 0, tot, err: "" }; if (tab === "kuran") { KU.keep = true; kRender(); }
+  try { const c = window.caches ? await caches.open(KCACHE) : null;
+    for (const [url, raw] of P) { if (c && await c.match(url)) { KU.dl.got += raw; kDlDraw(); continue; }
+      const r = await fetch(url, { cache: "no-store" }); if (!r.ok) throw new Error("HTTP " + r.status);
+      let body; if (r.body && r.body.getReader) { const rd = r.body.getReader(), ch = []; let n = 0; for (; ;) { const { done, value } = await rd.read(); if (done) break; ch.push(value); n += value.length; KU.dl.cur = Math.min(n, raw); kDlDraw(); } body = new Blob(ch, { type: "application/json" }); }
+      else body = await r.blob();
+      if (c) await c.put(url, new Response(body, { headers: { "Content-Type": "application/json" } })); KU.dl.got += raw; KU.dl.cur = 0; kDlDraw(); }
+    S.kDL = KMETA.ver; save(); try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) { }
+    KU.dl = null; toast("Kur'an-ı Kerîm indirildi · artık internetsiz açılır"); if (tab === "kuran") kRender(); }
+  catch (e) { KU.dl.err = navigator.onLine === false ? "İnternet bağlantısı yok. Bağlanınca “Devam et”e basın; inen kısım silinmez." : "İndirme yarıda kaldı. “Devam et”e basın; inen kısım silinmez."; KU.dl.fail = true; kDlDraw(); } }
+function kDlDraw() { const el = document.getElementById("kdl"); if (!el || !KU.dl) return; if (!el.querySelector(".kbar")) { KU.keep = true; kRender(); return; } const d = KU.dl, pc = Math.min(100, Math.round((d.got + (d.cur || 0)) / d.tot * 100));
+  el.querySelector(".kbar i").style.width = pc + "%"; el.querySelector(".kpc").textContent = "%" + pc; const m = el.querySelector(".kmsg"); m.textContent = d.err || "İndiriliyor… Bu sırada uygulamanın diğer bölümlerini kullanabilirsiniz.";
+  const b = el.querySelector("[data-kdl]"); if (b) { b.hidden = !d.fail; b.innerHTML = KICO.indir + "<span>Devam et</span>"; } if (d.fail) KU.dl = Object.assign(d, { busy: false }); }
+function kDlCard() { const mb = (KMETA.parts.reduce((a, x) => a + x[2], 0) / 1048576).toFixed(1).replace(".", ","), d = KU.dl, pc = d ? Math.round((d.got + (d.cur || 0)) / d.tot * 100) : 0;
+  return '<div class="card kdl" id="kdl"><div class="kdlh">' + KICO.indir + '<b>Kur\'ân-ı Kerîm\'i indir</b></div>' +
+    '<p class="note">Bir kez indirilir (yaklaşık <b>' + mb + ' MB</b>), telefonunuzda saklanır. Sonra internetsiz açılır ve bir daha sorulmaz. Arapça metin, okunuş ve Türkçe meal birlikte gelir.</p>' +
+    (d ? '<div class="kbar"><i style="width:' + pc + '%"></i></div><div class="kdlr"><span class="kmsg note">' + (d.err || "İndiriliyor…") + '</span><b class="kpc">%' + pc + '</b></div><button class="btn primary" data-kdl="1"' + (d.fail ? "" : " hidden") + '>' + KICO.indir + '<span>Devam et</span></button>'
+      : '<button class="btn primary kdlb" data-kdl="1">' + KICO.indir + '<span>İndir</span></button>') + '</div>'; }
+
+/* ---------- görünümler ---------- */
+function viewKuran() { kSt(); const v = KU.v; if (v === "oku") return kOku(); if (v === "sureler") return kSureler(); if (v === "cuzler") return kCuzler(); if (v === "sayfalar") return kSayfalar(); if (v === "ayrac") return kAyraclar(); return kHome(); }
+function kTop(t, back) { return '<div class="ktop">' + (back ? '<button class="kback" data-kv="' + back + '" aria-label="Geri">' + KICO.geri + '</button>' : '<span></span>') + '<h2>' + t + '</h2><span></span></div>'; }
+function kHome() { const H = S.kHat, son = S.kSon, hj = kJuzOfPage(H.p), bug = (H.gun || {})[kGun()] || 0;
+  return '<section class="view kuran">' + '<div class="khero"><div class="klogo" lang="ar">القرآن الكريم</div><div class="ksub">Kur\'ân-ı Kerîm</div></div>' +
+    (kHazir() ? "" : kDlCard()) +
+    '<div class="k3">' + [["sureler", "Sûreler", KICO.sure], ["cuzler", "Cüzler", KICO.cuz], ["sayfalar", "Sayfalar", KICO.sayfa]].map(([k, l, ic]) => '<button class="card kbig" data-kv="' + k + '">' + ic + '<span>' + l + '</span></button>').join("") + '</div>' +
+    '<div class="card klist">' +
+      '<button class="krow" data-kv="ayrac">' + KICO.ayr + '<span class="kt">Tüm Ayraçlar<small>' + (S.kAyr.length ? S.kAyr.length + " ayraç" : "Âyetlerdeki ayraç işaretine dokunarak ekleyin") + '</small></span>' + I.chevR + '</button>' +
+      '<button class="krow" data-khat="1"><span class="kic kred">' + KICO.pin + '</span><span class="kt">Günlük Hatmim<small>' + hj + '. Cüz · ' + Math.round((H.p - 1) / 604 * 100) + '% · Bugün ' + bug + ' sayfa' + (H.bitti ? ' · ' + H.bitti + ' hatim' : '') + '</small></span>' + kSayfaNo(H.p) + I.chevR + '</button></div>' +
+    (son ? '<button class="card krow kson" data-kgo="' + son.s + ':' + son.a + '"><span class="kic kor">' + KICO.saat + '</span><span class="kt">' + esc(kName(son.s)) + ' Sûresi<small>' + kJuz(son.s, son.a) + '. Cüz · ' + son.a + '. âyet</small><small>Son Okuma: <b>' + kOnce(son.t) + '</b></small></span>' + kSayfaNo(kPage(son.s, son.a)) + I.chevR + '</button>' : '') +
+    '<h3 class="khd">Hızlı Erişim</h3><div class="kchips">' + KHIZ.map(([s, l]) => '<button class="chip" data-ks="' + s + '">' + l + '</button>').join("") + '</div>' +
+    '<p class="note">Arapça metin: Tanzil.net (Uthmânî hat) · Meal: Ruvvâd Tercüme Merkezi, QuranEnc.com (v1.0.4) · Okunuş: Kemenag transliterasyonundan Türkçe harflere uyarlandı · Sayfa ve cüz numaraları Medine Mushafı\'na (604 sayfa) göredir.</p></section>'; }
+function kSureCard(i) { const [n, ar, t, ay, pg] = KMETA.s[i - 1], oz = KOZEL[i] || [], sj = KMETA.sj.filter(x => x[0] === i);
+  return '<div class="card ksure"><button class="kmain" data-ks="' + i + '"><span class="kno">' + i + '.</span><span class="kt"><b>' + esc(n) + ' Sûresi</b><small>' + (t === 1 ? "Mekkî" : "Medenî") + ' · ' + ay + ' Âyet</small></span><span class="kar" lang="ar">' + ar + '</span>' + kSayfaNo(pg) + I.chevR + '</button>' +
+    (oz.length || sj.length ? '<div class="koz">' + oz.map(([l, a, b]) => '<button data-kgo="' + i + ':' + a + '">' + l + ' (' + (a === b ? a : a + '-' + b) + ')</button>').join("") + sj.map(x => '<button class="ksj" data-kgo="' + i + ':' + x[1] + '">۩ Secde (' + x[1] + ')</button>').join("") + '</div>' : '') + '</div>'; }
+function kSureler() { const q = trNorm((KU.q || "").trim()); let list = KMETA.s.map((x, i) => i + 1);
+  if (q && !/^\d+\s*[:.\/ -]\s*\d+$/.test(q)) list = list.filter(i => String(i) === q || trNorm(KMETA.s[i - 1][0]).includes(q));
+  const m = q.match(/^(\d+)\s*[:.\/ -]\s*(\d+)$/), hint = m ? (+m[1] >= 1 && +m[1] <= 114 && +m[2] >= 1 && +m[2] <= KMETA.s[+m[1] - 1][3] ? '<button class="card krow" data-kgo="' + (+m[1]) + ':' + (+m[2]) + '">' + KICO.sayfa + '<span class="kt">' + esc(kName(+m[1])) + ' Sûresi ' + (+m[2]) + '. âyete git<small>Sayfa ' + kPage(+m[1], +m[2]) + '</small></span>' + I.chevR + '</button>' : '<div class="card empty">Böyle bir âyet yok.</div>') : '';
+  return '<section class="view kuran">' + kTop("Sûreler", "home") + '<div class="hsearch"><span class="hsi">' + I.search + '</span><input id="kQ" type="search" autocomplete="off" placeholder="Sûre adı veya âyet (ör. 2:255)" value="' + esc(KU.q || "") + '" aria-label="Sûre veya âyet ara"></div>' + hint +
+    '<div class="list">' + (m ? "" : list.length ? list.map(kSureCard).join("") : '<div class="card empty">Sûre bulunamadı.</div>') + '</div></section>'; }
+function kCuzler() { return '<section class="view kuran">' + kTop("Cüzler", "home") + '<div class="list">' + KMETA.j.map(([s, a], k) => { const j = k + 1, p = kPage(s, a), e0 = KJI[k], e1 = k < 29 ? KJI[k + 1] : 1e9, sj = KMETA.sj.filter(([ss, aa]) => { const x = kIdx(ss, aa); return x >= e0 && x < e1; });
+    return '<div class="card ksure"><button class="kmain" data-kp="' + p + '"><span class="kcz"><b>' + j + '.</b><small>Cüz</small></span><span class="kt"><b>' + esc(kName(s)) + ' Sûresi</b><small>' + a + '. Âyet</small></span>' + kSayfaNo(p) + I.chevR + '</button>' + (sj.length ? '<div class="koz"><span class="note">Secde Âyetleri:</span>' + sj.map(([ss, aa]) => '<button class="ksj" data-kgo="' + ss + ':' + aa + '">۩ ' + esc(kName(ss)) + ' (' + aa + ')</button>').join("") + '</div>' : '') + '</div>'; }).join("") + '</div></section>'; }
+function kSayfalar() { const open = kJuzOfPage(KU.p || 1);
+  return '<section class="view kuran">' + kTop("Sayfalar", "home") + '<div class="card kgit"><label for="kPg">Sayfaya git</label><input id="kPg" type="number" inputmode="numeric" min="1" max="604" placeholder="1 - 604" value=""><button class="btn primary" data-kpgo="1">Git</button></div>' +
+    '<div class="list">' + KMETA.j.map((x, k) => { const j = k + 1, p0 = kJuzOfPageStart(j), p1 = j < 30 ? kJuzOfPageStart(j + 1) - 1 : 604, ps = []; for (let p = p0; p <= p1; p++) ps.push(p);
+      return '<details class="card kjz"' + (j === open ? " open" : "") + '><summary><span><b>' + j + '. Cüz</b><small> · sayfa ' + p0 + ' - ' + p1 + '</small></span><span class="chev">' + I.chev + '</span></summary><div class="kpg">' + ps.map(p => '<button data-kp="' + p + '">' + p + '</button>').join("") + '</div></details>'; }).join("") + '</div></section>'; }
+function kJuzOfPageStart(j) { const [s, a] = KMETA.j[j - 1]; return kPage(s, a); }
+function kAyraclar() { const L = S.kAyr.slice().sort((a, b) => b.t - a.t);
+  return '<section class="view kuran">' + kTop("Tüm Ayraçlar", "home") + (L.length ? '<div class="list">' + L.map(b => '<div class="card krow kayrr"><button class="kmainr" data-kgo="' + b.s + ':' + b.a + '">' + KICO.ayrOn + '<span class="kt">' + esc(kName(b.s)) + ' Sûresi · ' + b.a + '. âyet<small>' + kJuz(b.s, b.a) + '. Cüz · Sayfa ' + kPage(b.s, b.a) + ' · ' + kOnce(b.t) + '</small></span></button><button class="kx" data-kb="' + b.s + ':' + b.a + '" aria-label="Ayracı kaldır">×</button></div>').join("") + '</div>' : '<div class="card empty">Henüz ayraç yok. Okurken âyetin yanındaki ' + KICO.ayr + ' işaretine dokunun.</div>') + '</section>'; }
+/* okuma ekranı: sûre (KU.s) veya sayfa (KU.p) */
+function kAyet(s, r, gor) { const [n, ar, ok, ml, fn] = r, on = S.kAyr.some(b => b.s === s && b.a === n), sec = kSec(s, n);
+  return '<div class="kay' + (sec ? " ksec" : "") + '" id="ka-' + s + '-' + n + '" data-s="' + s + '" data-a="' + n + '">' +
+    (gor !== "ml" ? '<div class="kart" lang="ar" dir="rtl">' + esc(ar) + ' <span class="kayn">﴿' + toAr(n) + '﴾</span>' + (sec ? ' <span class="ksecm" title="Secde âyeti">۩</span>' : '') + '</div>' : '') +
+    (gor === "hepsi" ? '<p class="kok">' + esc(ok) + '</p>' : '') +
+    (gor !== "ar" ? '<p class="kml"><b>' + n + '.</b> ' + esc(ml) + '</p>' : '') + (fn && gor !== "ar" ? '<details class="kfn"><summary>Açıklama</summary><p>' + esc(fn).replace(/\n/g, "<br>") + '</p></details>' : '') +
+    '<div class="kact">' + (sec ? '<span class="ksecl">۩ Secde âyeti</span>' : '') + '<button data-kb="' + s + ':' + n + '" aria-pressed="' + on + '" aria-label="Ayraç">' + (on ? KICO.ayrOn : KICO.ayr) + '</button><button data-kc="' + s + ':' + n + '" aria-label="Kopyala">' + KICO.kopya + '</button></div></div>'; }
+function kBaslik(s) { const [n, ar, t, ay] = KMETA.s[s - 1]; return '<div class="kbas"><div class="kbn" lang="ar">سورة ' + ar.replace(/^سورة\s*/, "") + '</div><b>' + esc(n) + ' Sûresi</b><small>' + (t === 1 ? "Mekkî" : "Medenî") + ' · ' + ay + ' âyet</small></div>' + (s !== 1 && s !== 9 ? '<div class="besmele kbes" lang="ar">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>' : ''); }
+function kOku() { const gor = S.kGor, seg = '<div class="seg s4 kgor" role="group" aria-label="Gösterim">' + KGOR.map(([k, l]) => '<button data-kgor="' + k + '" aria-pressed="' + (gor === k) + '">' + l + '</button>').join("") + '</div>';
+  if (!kHazir() && !KD.parts[KMETA.pm[(KU.mode === "sayfa" ? KMETA.p[KU.p - 1][0] : KU.s) - 1]]) return '<section class="view kuran">' + kTop(KU.mode === "sayfa" ? "Sayfa " + KU.p : esc(kName(KU.s)) + " Sûresi", KU.from) + kDlCard() + '</section>';
+  if (KU.mode === "sayfa") { const p = KU.p, i0 = KPI[p - 1], i1 = p < 604 ? KPI[p] : KCUM[114], [s0] = kRef(i0), [s1] = kRef(i1 - 1), list = []; for (let s = s0; s <= s1; s++) list.push(s);
+    if (!kNeed(list)) return '<section class="view kuran">' + kTop("Sayfa " + p, KU.from) + (KU.err ? '<div class="card empty">' + KU.err + '</div>' : '<div class="card empty">Yükleniyor…</div>') + '</section>';
+    let h = ""; for (let i = i0; i < i1; i++) { const [s, a] = kRef(i), r = kSure(s)[a - 1]; if (a === 1) h += kBaslik(s); h += kAyet(s, r, gor); }
+    const nav = '<div class="knav"><button class="btn" data-kp="' + (p - 1) + '"' + (p <= 1 ? " disabled" : "") + '>' + KICO.geri + '<span>Önceki</span></button><span class="knavm">' + kSayfaNo(p) + '<small>' + kJuzOfPage(p) + '. Cüz</small></span><button class="btn" data-kp="' + (p + 1) + '"' + (p >= 604 ? " disabled" : "") + '><span>Sonraki</span>' + KICO.ileri + '</button></div>' + (KU.hat && p === 604 ? '<button class="btn primary khb" data-khbit="1">Hatmi tamamladım</button>' : '');
+    return '<section class="view kuran koku">' + kTop((KU.hat ? "Günlük Hatim · " : "") + "Sayfa " + p, KU.from) + seg + (KU.hat ? '<p class="note khatn">Hatim: sayfa ' + S.kHat.p + ' / 604 · Bugün ' + ((S.kHat.gun || {})[kGun()] || 0) + ' sayfa okudunuz. “Sonraki” ile ilerledikçe kaydedilir.</p>' : '') + nav + '<div class="card kmus">' + h + '</div>' + nav + '</section>'; }
+  const s = KU.s; if (!kNeed([s])) return '<section class="view kuran">' + kTop(esc(kName(s)) + " Sûresi", KU.from) + (KU.err ? '<div class="card empty">' + KU.err + '</div>' : '<div class="card empty">Yükleniyor…</div>') + '</section>';
+  const rows = kSure(s), nav = '<div class="knav"><button class="btn" data-ks="' + (s - 1) + '"' + (s <= 1 ? " disabled" : "") + '>' + KICO.geri + '<span>Önceki sûre</span></button><button class="btn" data-ks="' + (s + 1) + '"' + (s >= 114 ? " disabled" : "") + '><span>Sonraki sûre</span>' + KICO.ileri + '</button></div>';
+  return '<section class="view kuran koku">' + kTop(esc(kName(s)) + " Sûresi", KU.from) + seg + '<div class="card kmus">' + kBaslik(s) + rows.map(r => kAyet(s, r, gor)).join("") + '</div>' + nav + '</section>'; }
+
+/* ---------- gezinme ---------- */
+function kRender() { if (tab !== "kuran") return; const y = window.scrollY; render(); if (KU.keep) window.scrollTo(0, y); KU.keep = false; }
+function kGo(v, o) { KU.err = ""; Object.assign(KU, o || {}); if (v !== "oku") KU.from = "home"; KU.v = v; if (tab !== "kuran") { tab = "kuran"; try { history.replaceState(null, "", "#kuran"); } catch (e) { } } render(); window.scrollTo(0, 0); if (v === "oku") kAfter(); }
+function kOpenSure(s, a, from) { if (s < 1 || s > 114) return; kGo("oku", { mode: "sure", s, a: a || 0, hat: false, from: from || (KU.v === "oku" ? KU.from : KU.v) }); }
+function kOpenPage(p, hat, from) { p = Math.max(1, Math.min(604, p | 0)); if (KU.hat && hat !== false && KU.v === "oku" && KU.mode === "sayfa") hat = true;
+  if (hat && p === S.kHat.p + 1) { S.kHat.p = p; S.kHat.gun = S.kHat.gun || {}; const g = kGun(); S.kHat.gun[g] = (S.kHat.gun[g] || 0) + 1; for (const k of Object.keys(S.kHat.gun)) if (k !== g && Object.keys(S.kHat.gun).length > 40) delete S.kHat.gun[k]; save(); }
+  kGo("oku", { mode: "sayfa", p, a: 0, hat: !!hat, from: from || (KU.v === "oku" ? KU.from : KU.v) }); }
+function kAfter() { const A = KU.a; requestAnimationFrame(() => { if (A) { KU.a = A; const el = document.getElementById("ka-" + KU.s + "-" + KU.a); if (!el) { kWatch(); return; } if (el) { el.scrollIntoView({ block: "start" }); window.scrollBy(0, -70); el.classList.add("hl"); setTimeout(() => el.classList.remove("hl"), 2200); } KU.a = 0; } kWatch(); }); }
+/* son okuma: ekranda en üstteki âyet */
+let kIO = null, kSonT = 0;
+function kWatch() { if (kIO) kIO.disconnect(); if (!("IntersectionObserver" in window)) return; const vis = new Map();
+  kIO = new IntersectionObserver(es => { for (const e of es) { if (e.isIntersecting) vis.set(e.target, e.boundingClientRect.top); else vis.delete(e.target); }
+    let best = null, bt = 1e9; for (const [el, t] of vis) { const r = el.getBoundingClientRect().top; if (r > -40 && r < bt) { bt = r; best = el; } }
+    if (best) { const s = +best.dataset.s, a = +best.dataset.a; clearTimeout(kSonT); kSonT = setTimeout(() => { S.kSon = { s, a, t: Date.now() }; save(); }, 400); } }, { rootMargin: "-60px 0px -40% 0px" });
+  document.querySelectorAll("#main .kay").forEach(el => kIO.observe(el)); }
+{ const _r20 = render; render = function () { const r = _r20.apply(this, arguments); if (tab === "kuran" && KU.v === "oku") kWatch(); else if (kIO) { kIO.disconnect(); kIO = null; } return r; }; }
+main.addEventListener("click", e => { if (tab !== "kuran") return; const b = e.target.closest("button"); if (!b) return; const d = b.dataset;
+  if (d.kdl) { if (KU.dl && KU.dl.fail) KU.dl = null; kIndir(); return; }
+  if (d.kv) { if (d.kv === "oku") return; kGo(d.kv); return; }
+  if (d.ks) { kOpenSure(+d.ks); return; }
+  if (d.kgo) { const [s, a] = d.kgo.split(":").map(Number); kOpenSure(s, a); return; }
+  if (d.kp) { kOpenPage(+d.kp, KU.hat && KU.v === "oku"); return; }
+  if (d.khat) { kOpenPage(S.kHat.p, true, "home"); return; }
+  if (d.khbit) { S.kHat.bitti = (S.kHat.bitti || 0) + 1; S.kHat.p = 1; save(); toast("Hatminiz kabul olsun 🤲 · Yeni hatim 1. sayfadan başladı"); kGo("home"); return; }
+  if (d.kpgo) { const v = +(document.getElementById("kPg") || {}).value; if (v >= 1 && v <= 604) kOpenPage(v, false, "sayfalar"); else toast("1 ile 604 arasında bir sayfa yazın"); return; }
+  if (d.kgor) { S.kGor = d.kgor; save(); const top = document.querySelector("#main .kay"); KU.keep = true; kRender(); kWatch(); return; }
+  if (d.kb) { const [s, a] = d.kb.split(":").map(Number); kSt(); const i = S.kAyr.findIndex(x => x.s === s && x.a === a); if (i >= 0) { S.kAyr.splice(i, 1); toast("Ayraç kaldırıldı"); } else { S.kAyr.push({ s, a, t: Date.now() }); toast("Ayraç eklendi"); } save();
+    if (KU.v === "ayrac") { KU.keep = true; kRender(); } else { b.setAttribute("aria-pressed", i < 0); b.innerHTML = i < 0 ? KICO.ayrOn : KICO.ayr; } return; }
+  if (d.kc) { const [s, a] = d.kc.split(":").map(Number), r = kSure(s) && kSure(s)[a - 1]; if (!r) return; const t = r[1] + "\n\n" + r[3] + "\n(" + kName(s) + " Sûresi, " + a + ". âyet)";
+    (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast("Âyet kopyalandı"), () => toast("Kopyalanamadı")); return; } });
+main.addEventListener("input", e => { if (tab === "kuran" && e.target.id === "kQ") { KU.q = e.target.value; clearTimeout(kSonT); const pos = e.target.selectionStart; render(); const i = document.getElementById("kQ"); if (i) { i.focus(); try { i.setSelectionRange(pos, pos); } catch (er) { } } } });
+main.addEventListener("keydown", e => { if (tab === "kuran" && e.target.id === "kPg" && e.key === "Enter") { const v = +e.target.value; if (v >= 1 && v <= 604) kOpenPage(v, false, "sayfalar"); } });
+/* Dualar ve İlmihal: tek çatı (üstte iki büyük sekme) */
+function duaIlmSeg() { return '<div class="seg duailm" role="group" aria-label="Bölüm"><button data-go="dualar" aria-pressed="' + (tab === "dualar") + '">Dualar ve Sûreler</button><button data-go="rehber" aria-pressed="' + (tab === "rehber") + '">İlmihal</button></div>'; }
+try { window.__zk = { ku: () => KU, st: () => S, kGo, kOpenSure, kOpenPage, go: t => go(t) }; } catch (e) { }
+
 function render(){
   renderTabs();
   requestAnimationFrame(()=>{ const on=document.querySelector(".steps .on"); if(on){ const p=on.parentElement; p.scrollLeft=on.offsetLeft-p.clientWidth/2+on.offsetWidth/2; } });
@@ -2384,7 +2624,7 @@ function render(){
 function viewHTML(t){
   const prev=tab; tab=t;
   try{
-  const html = ({takvim:viewTakvim, mubarek:viewMubarek, nafile:viewNafile, hatirlatici:viewHatirlatici, kaza:viewKaza, esma:viewEsma, sayac:viewSayac, vakitler:viewVakitler, dualar:viewDualar, hadisler:viewHadisler, rehber:viewRehber, kible:viewKible, tesbihler:viewTesbihler, zikirler:viewZikirler, istatistik:viewIstatistik}[t])();
+  const html = ({takvim:viewTakvim, mubarek:viewMubarek, nafile:viewNafile, hatirlatici:viewHatirlatici, kaza:viewKaza, esma:viewEsma, sayac:viewSayac, vakitler:viewVakitler, dualar:viewDualar, hadisler:viewHadisler, rehber:viewRehber, kible:viewKible, tesbihler:viewTesbihler, zikirler:viewZikirler, istatistik:viewIstatistik, kuran:viewKuran}[t])();
   if(t==="sayac") return html;
   const z=S.fs||1; return fsBar(z)+'<div class="zoomwrap" style="zoom:'+z+'">'+html+'</div>';
   } finally { tab=prev; }
